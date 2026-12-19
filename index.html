@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Band 8 Lexicon — 103 Curated Words, Antonyms &amp; Practice</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* 3D Flashcard Flip Mechanics */
+    .perspective-1000 { perspective: 1200px; }
+    .preserve-3d { transform-style: preserve-3d; transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1); }
+    .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .rotate-y-180 { transform: rotateY(180deg); }
+    .is-flipped { transform: rotateY(180deg); }
+
+    /* Custom accessible select arrow */
+    .cloze-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%234F46E5' stroke-width='2.2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.5rem center;
+      background-size: 0.9rem 0.9rem;
+      padding-right: 1.85rem;
+      max-width: 100%;
+    }
+    .dark .cloze-select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23818CF8' stroke-width='2.2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    }
+
+    @keyframes pulseUrgent {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.72; transform: scale(1.03); }
+    }
+    .timer-urgent { animation: pulseUrgent 1s ease-in-out infinite; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-x-hidden min-h-screen flex flex-col">
+
+  <!-- STICKY TOP HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-sm sm:text-base shadow-sm shrink-0">
+          8+
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-sm sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white truncate">IELTS Band 8 Lexicon</h1>
+            <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-900/40 dark:text-emerald-300 dark:border-emerald-800">
+              103 Items · +3 New
+            </span>
+          </div>
+          <p class="hidden md:block text-[11px] text-slate-500 dark:text-slate-400">Transitivity-aware vocabulary, antonyms &amp; 60-minute timed exam</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-900/30 border border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
+          <span>Mastered:</span>
+          <span id="headerMasteredCount">0/103</span>
+        </div>
+        <button id="darkModeToggle" type="button" aria-label="Toggle Dark Mode" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 flex items-center justify-center transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-9h-1M4.34 12h-1m15.07-6.07l-.7.7M6.34 17.66l-.7.7m12.72 0l-.7-.7M6.34 6.34l-.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs (Desktop & Mobile Scrollable Pill Strip) -->
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 border-t border-slate-100 dark:border-slate-800/80">
+      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2" aria-label="Primary sections">
+        <button data-tab="flashcards" class="nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <span>Flashcards (103)</span>
+        </button>
+        <button data-tab="antonyms" class="nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <span>Antonym Pairing</span>
+          <span class="px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-500 text-white leading-none">NEW</span>
+        </button>
+        <button data-tab="mcq" class="nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <span>MCQ Practice</span>
+        </button>
+        <button data-tab="gapfill" class="nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <span>Gap-Fill (Drop-List)</span>
+        </button>
+        <button data-tab="test" class="nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <span>60-Min Timed Test</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-6">
+
+    <!-- ================================================================ -->
+    <!-- SECTION 1: INTERACTIVE 3D FLASHCARDS                             -->
+    <!-- ================================================================ -->
+    <section id="view-flashcards" class="view-section">
+      <!-- Controls Card -->
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm mb-5 space-y-3.5">
+        <div class="flex flex-col sm:flex-row gap-3 sm:items-center justify-between">
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input id="fcSearch" type="text" placeholder="Search word, IPA, definition, collocation, or antonym..." class="w-full min-h-[42px] pl-10 pr-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <div class="inline-flex bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+              <button id="btnViewGrid" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold transition">Grid View</button>
+              <button id="btnViewDeck" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold transition">Focus Deck</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Chips -->
+        <div id="fcCategoryChips" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+
+        <!-- Status & Count Row -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="fcStatusFilter" class="text-xs font-bold text-slate-500 dark:text-slate-400">Status:</label>
+            <select id="fcStatusFilter" class="min-h-[36px] rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-semibold px-2.5 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="All">All Cards</option>
+              <option value="Mastered">Mastered</option>
+              <option value="Bookmarked">Bookmarked</option>
+              <option value="Needs Review">Needs Review</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <span id="fcCountLabel">Showing 103 of 103</span>
+            <button id="fcResetBtn" type="button" class="text-indigo-600 dark:text-indigo-400 font-bold hover:underline hidden">Reset filters</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid Container -->
+      <div id="fcGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+
+      <!-- Focus Deck Container -->
+      <div id="fcDeck" class="hidden max-w-2xl mx-auto">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2">
+          <span id="deckCounter">Card 1 of 103</span>
+          <span class="hidden sm:inline">← / → Navigate · Space Flip · M Master</span>
+        </div>
+        <div class="h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden mb-4">
+          <div id="deckProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 1%"></div>
+        </div>
+        <div id="deckCardSlot" class="mb-5"></div>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <button id="deckPrev" type="button" class="min-h-[42px] px-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition shadow-sm">← Prev</button>
+          <button id="deckShuffle" type="button" class="min-h-[42px] px-4 rounded-xl bg-indigo-50 dark:bg-indigo-900/30 border border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 text-sm font-bold hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition">Shuffle</button>
+          <button id="deckNext" type="button" class="min-h-[42px] px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition shadow-sm">Next →</button>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="fcEmpty" class="hidden text-center py-14 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+        <p class="font-bold text-slate-700 dark:text-slate-200">No matching flashcards found.</p>
+        <p class="text-xs text-slate-500 mt-1">Try clearing your search or switching status filters.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SECTION 2: NEW ANTONYM PAIRING PRACTICE DRILL                    -->
+    <!-- ================================================================ -->
+    <section id="view-antonyms" class="view-section hidden space-y-5">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">Antonym Pairing Practice Drill</h2>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-500 text-white">NEW</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Pair Band-8 opposites while respecting grammatical mirrors (transitive vs. intransitive).</p>
+          </div>
+          <!-- Sub-mode Toggle Pills -->
+          <div class="inline-flex bg-slate-100 dark:bg-slate-800 p-1 rounded-xl shrink-0">
+            <button id="subTabPairMatch" type="button" class="px-3.5 py-2 rounded-lg text-xs font-bold transition">Pair Matching</button>
+            <button id="subTabMirrorCheck" type="button" class="px-3.5 py-2 rounded-lg text-xs font-bold transition">Grammatical Mirror Check</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-MODE A: PAIR MATCHING (6 Rounds × 5 Pairs) -->
+      <div id="antPairMatchView" class="space-y-4">
+        <!-- Round Selector -->
+        <div id="antRoundPills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+        <!-- Live Stats & Controls Bar -->
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-3 sm:gap-5 text-xs sm:text-sm font-bold">
+              <span class="text-slate-600 dark:text-slate-300">Paired: <span id="antProgress" class="text-indigo-600 dark:text-indigo-400">0/5</span></span>
+              <span class="text-slate-600 dark:text-slate-300">Checked: <span id="antAttempts">0</span></span>
+              <span class="text-slate-600 dark:text-slate-300">Accuracy: <span id="antAccuracy">100%</span></span>
+              <span class="text-amber-600 dark:text-amber-400">Streak: <span id="antStreak">0</span></span>
+              <span id="antVerifiedPill" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-800">Round Verified</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="btnAntGrammarHints" type="button" class="min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                Show Grammar Hints
+              </button>
+              <button id="btnAntCheckRound" type="button" class="min-h-[38px] px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition shadow-sm">
+                Check Round
+              </button>
+              <button id="btnAntReveal" type="button" class="min-h-[38px] px-3.5 rounded-xl border-2 border-indigo-200 dark:border-indigo-700 bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 text-xs font-bold hover:bg-indigo-50 dark:hover:bg-indigo-900/30 transition inline-flex items-center gap-1.5">
+                <span aria-hidden="true">👁</span> <span id="btnAntRevealLabel">Reveal Answers</span>
+              </button>
+              <button id="btnAntShuffle" type="button" class="min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition">Shuffle</button>
+              <button id="btnAntReset" type="button" class="min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition">Reset Round</button>
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">
+            Click a card in Column A and a card in Column B to link them (numbered badges 1–5). Click any linked card to unlink. Use <strong>Check Round</strong> to grade all links or <strong>Reveal Answers</strong> to inspect the answer key.
+          </p>
+        </div>
+
+        <!-- Special Pedagogical Trap Banner (deteriorate <-> ameliorate) -->
+        <div id="antTrapBanner" class="hidden p-4 rounded-2xl bg-amber-50 dark:bg-amber-900/30 border-2 border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-100 text-xs sm:text-sm leading-relaxed shadow-sm">
+          <div class="font-extrabold text-amber-800 dark:text-amber-200 mb-1">⚠ Grammatical Mirror Tip</div>
+          Close in meaning, but not exact grammatical mirrors! <strong>'deteriorate'</strong> is typically intransitive (no object — pair with <strong>'improve'</strong>), while <strong>'ameliorate'</strong> is typically transitive (takes an object — pair with <strong>'exacerbate'</strong>). Try matching by grammar too!
+        </div>
+
+        <!-- Generic Feedback Banner -->
+        <div id="antFeedbackBanner" class="hidden px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-center"></div>
+
+        <!-- Two-Column Side-by-Side Matching Board (Responsive on Mobile & Desktop) -->
+        <div class="grid grid-cols-2 gap-2.5 sm:gap-5">
+          <div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2 pl-1">Column A</div>
+            <div id="antColA" class="space-y-2.5"></div>
+          </div>
+          <div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2 pl-1">Column B (Opposites)</div>
+            <div id="antColB" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- Reveal Answers Key Panel -->
+        <div id="antAnswerKeyWrap" class="hidden bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-sm font-extrabold text-indigo-700 dark:text-indigo-300">Round Answer Key</h3>
+            <span class="text-[11px] font-bold text-slate-400">Matches A–E highlighted on the board above</span>
+          </div>
+          <div id="antAnswerKeyBody" class="overflow-x-auto"></div>
+        </div>
+
+        <!-- Round Complete Summary -->
+        <div id="antRoundComplete" class="hidden p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-900/25 border border-emerald-200 dark:border-emerald-800 text-center">
+          <h3 class="text-lg font-extrabold text-emerald-800 dark:text-emerald-200">Round Complete! Excellent mirroring.</h3>
+          <p id="antRoundCompleteSub" class="text-xs sm:text-sm text-emerald-700 dark:text-emerald-300 mt-1"></p>
+          <button id="btnAntNextRound" type="button" class="mt-3 min-h-[42px] px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold transition shadow-sm">
+            Next Round →
+          </button>
+        </div>
+
+        <!-- Matched Pair Breakdown Cards -->
+        <div id="antBreakdownWrap" class="hidden space-y-2.5">
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Matched Pair Breakdown</h3>
+          <div id="antBreakdownList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+
+      <!-- SUB-MODE B: GRAMMATICAL MIRROR CHECK (10 Questions) -->
+      <div id="antMirrorCheckView" class="hidden max-w-3xl mx-auto">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-500 mb-3">
+            <span id="mirrorCounter">Question 1 of 10</span>
+            <div class="flex items-center gap-3">
+              <span class="text-indigo-600 dark:text-indigo-400">Score: <span id="mirrorScore">0</span></span>
+              <span class="text-amber-600 dark:text-amber-400">Revealed: <span id="mirrorRevealedCount">0</span></span>
+            </div>
+          </div>
+          <div class="h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-4">
+            <div id="mirrorProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 10%"></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+            <button id="btnMirrorRevealQ" type="button" class="min-h-[36px] px-3.5 rounded-xl border border-indigo-200 dark:border-indigo-700 bg-indigo-50/70 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 text-xs font-bold hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition">
+              👁 Reveal Answer
+            </button>
+            <button id="btnMirrorRevealAll" type="button" class="min-h-[36px] px-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+              Reveal All Answers
+            </button>
+          </div>
+
+          <div id="mirrorQuestionSlot"></div>
+          <div id="mirrorFeedbackSlot" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+
+          <div id="mirrorAllKeyWrap" class="hidden mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 space-y-2">
+            <h4 class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">All 10 Mirror Check Answers</h4>
+            <div id="mirrorAllKeyList" class="space-y-2 max-h-96 overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="mt-5 flex items-center justify-between">
+            <button id="btnMirrorRestart" type="button" class="text-xs font-bold text-slate-500 hover:text-indigo-600">Restart Check</button>
+            <button id="btnMirrorNext" type="button" class="hidden min-h-[42px] px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition">Next Question →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SECTION 3: MCQ PRACTICE (35+ Rich Questions)                     -->
+    <!-- ================================================================ -->
+    <section id="view-mcq" class="view-section hidden max-w-3xl mx-auto space-y-4">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">MCQ Practice</h2>
+          <div class="flex items-center gap-3 text-xs sm:text-sm font-bold">
+            <span class="text-emerald-600 dark:text-emerald-400">Score: <span id="mcqScore">0</span>/<span id="mcqTotal">0</span></span>
+            <span class="text-amber-600 dark:text-amber-400">Streak: <span id="mcqStreak">0</span></span>
+          </div>
+        </div>
+        <div id="mcqFilterPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span id="mcqIdxBadge" class="text-xs font-bold text-slate-400">Question 1 of 35</span>
+          <div class="flex items-center gap-2">
+            <button id="btnMcqShuffle" type="button" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Shuffle</button>
+            <button id="btnMcqRestart" type="button" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Restart</button>
+          </div>
+        </div>
+        <div id="mcqPrompt" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-5"></div>
+        <div id="mcqOptions" class="space-y-2.5"></div>
+        <div id="mcqFeedback" class="hidden mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed"></div>
+        <div class="mt-5 flex justify-end">
+          <button id="btnMcqNext" type="button" class="hidden min-h-[42px] px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition">Next Question →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SECTION 4: GAP-FILL (DROP-LIST) PRACTICE — 11 SETS (ALL 103)     -->
+    <!-- ================================================================ -->
+    <section id="view-gapfill" class="view-section hidden space-y-4">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">Gap-Fill Practice (Drop-List)</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">11 themed sets covering all 103 words &amp; expressions with zero omissions.</p>
+          </div>
+          <span id="gapSetScoreBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 shrink-0 self-start">Not checked yet</span>
+        </div>
+        <div id="gapSetPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm">
+        <h3 id="gapSetTitle" class="text-base sm:text-lg font-extrabold text-indigo-700 dark:text-indigo-300 pb-3 border-b border-slate-100 dark:border-slate-800">Set 1</h3>
+        <div id="gapSentences" class="divide-y divide-slate-100 dark:divide-slate-800 my-1"></div>
+        <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap gap-2">
+            <button id="btnGapCheck" type="button" class="min-h-[42px] px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition shadow-sm">Check Answers</button>
+            <button id="btnGapReset" type="button" class="min-h-[42px] px-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition">Reset Set</button>
+            <button id="btnGapShow" type="button" class="min-h-[42px] px-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">Show Answers</button>
+          </div>
+          <button id="btnGapNextSet" type="button" class="min-h-[42px] px-4 rounded-xl bg-slate-900 dark:bg-slate-700 hover:opacity-90 text-white text-sm font-bold transition">Next Set →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- SECTION 5: 60-MINUTE TIMED TEST (50 QUESTIONS)                   -->
+    <!-- ================================================================ -->
+    <section id="view-test" class="view-section hidden">
+      <!-- Launch Card -->
+      <div id="testLaunch" class="max-w-3xl mx-auto bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 text-xs font-bold mb-3">
+          ⏱ 60:00 Timed Exam · 50 Questions
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">IELTS Band 8 Vocabulary Timed Test</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">No immediate feedback until submission. You can flag questions, pause/resume (questions are masked while paused), and navigate freely.</p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400 uppercase">Part 1</div>
+            <div class="text-sm font-extrabold mt-0.5">20 MCQs</div>
+            <div class="text-[11px] text-slate-500">Vocab &amp; Expressions</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 uppercase">Part 2</div>
+            <div class="text-sm font-extrabold mt-0.5">12 Gap-Fills</div>
+            <div class="text-[11px] text-slate-500">Context Dropdowns</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-[11px] font-bold text-amber-600 dark:text-amber-400 uppercase">Part 3</div>
+            <div class="text-sm font-extrabold mt-0.5">10 Mirrors</div>
+            <div class="text-[11px] text-slate-500">Antonyms &amp; Grammar</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-[11px] font-bold text-slate-600 dark:text-slate-300 uppercase">Part 4</div>
+            <div class="text-sm font-extrabold mt-0.5">8 Collocations</div>
+            <div class="text-[11px] text-slate-500">Speaking &amp; Writing</div>
+          </div>
+        </div>
+
+        <button id="btnStartTest" type="button" class="mt-7 w-full sm:w-auto min-h-[48px] px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-extrabold shadow-sm transition">
+          Start 60-Minute Exam →
+        </button>
+      </div>
+
+      <!-- Active Exam View -->
+      <div id="testActive" class="hidden space-y-4">
+        <div class="sticky top-[104px] sm:top-[110px] z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border border-slate-200 dark:border-slate-800 rounded-2xl p-3 sm:p-4 shadow-md flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-3">
+            <div id="testTimer" class="font-mono text-xl sm:text-2xl font-extrabold px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-indigo-700 dark:text-indigo-300">60:00</div>
+            <div class="text-xs font-semibold text-slate-500">
+              <div>Answered: <span id="testAnsCount" class="font-bold text-slate-900 dark:text-white">0/50</span></div>
+              <div>Flagged: <span id="testFlagCount" class="font-bold text-amber-600">0</span></div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btnTestPause" type="button" class="min-h-[38px] px-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition">Pause</button>
+            <button id="btnTestSubmitOpen" type="button" class="min-h-[38px] px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold transition shadow-sm">Submit Early</button>
+          </div>
+        </div>
+
+        <!-- Pause Mask -->
+        <div id="testPauseMask" class="hidden py-16 px-4 rounded-2xl bg-amber-50 dark:bg-amber-900/25 border border-amber-200 dark:border-amber-800 text-center">
+          <p class="text-lg font-extrabold text-amber-900 dark:text-amber-200">Exam Paused — Questions Hidden</p>
+          <p class="text-xs text-amber-700 dark:text-amber-300 mt-1">The countdown timer is safely paused.</p>
+          <button id="btnTestResume" type="button" class="mt-4 min-h-[42px] px-6 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-bold transition">Resume Exam</button>
+        </div>
+
+        <!-- Exam Body: Current Question + Navigator -->
+        <div id="testExamBody" class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div class="lg:col-span-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800 mb-4">
+              <div>
+                <span id="testQPart" class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Part 1</span>
+                <div id="testQNumLabel" class="text-sm font-bold text-slate-800 dark:text-slate-100">Question 1 of 50</div>
+              </div>
+              <button id="btnTestFlag" type="button" class="min-h-[36px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold transition">⚐ Flag</button>
+            </div>
+            <div id="testQSlot" class="min-h-[180px]"></div>
+            <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+              <button id="btnTestPrev" type="button" class="min-h-[42px] px-5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition">← Prev</button>
+              <button id="btnTestNext" type="button" class="min-h-[42px] px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition">Next →</button>
+            </div>
+          </div>
+
+          <!-- Question Navigator Grid -->
+          <aside class="lg:col-span-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Question Navigator</h3>
+            <div class="flex flex-wrap gap-2.5 text-[10px] font-semibold text-slate-500 mb-3">
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-indigo-600 inline-block"></span> Answered</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-200 dark:bg-slate-700 inline-block"></span> Unanswered</span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500 inline-block"></span> Flagged</span>
+            </div>
+            <div id="testNavGrid" class="grid grid-cols-10 lg:grid-cols-5 gap-1.5"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Diagnostic Results Report -->
+      <div id="testReport" class="hidden max-w-4xl mx-auto space-y-5">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm text-center">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Diagnostic Results Report</h2>
+          <p class="text-xs text-slate-500 mt-1">Indicative IELTS Vocabulary Readiness estimate for self-study.</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800"><div id="repScore" class="text-2xl font-extrabold text-emerald-600">0/50</div><div class="text-xs font-semibold text-slate-500">Total Score</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800"><div id="repPct" class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">0%</div><div class="text-xs font-semibold text-slate-500">Accuracy</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800"><div id="repTime" class="text-2xl font-extrabold">00:00</div><div class="text-xs font-semibold text-slate-500">Time Used</div></div>
+            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-800"><div id="repTier" class="text-sm sm:text-base font-extrabold text-amber-800 dark:text-amber-200">Band 7.0–7.5</div><div class="text-[11px] font-semibold text-amber-700/80 dark:text-amber-300/80">Readiness Tier</div></div>
+          </div>
+          <div id="repBars" class="max-w-xl mx-auto mt-7 space-y-3 text-left"></div>
+          <button id="btnRetakeExam" type="button" class="mt-7 min-h-[44px] px-7 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold transition">Retake Exam (Reshuffle)</button>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="font-extrabold text-base">Question-by-Question Review</h3>
+            <div class="flex gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+              <button data-repfilter="all" class="rep-filter-btn px-3 py-1 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 shadow-sm">All Questions</button>
+              <button data-repfilter="incorrect" class="rep-filter-btn px-3 py-1 rounded-lg text-xs font-bold text-slate-500">Incorrect Only</button>
+              <button data-repfilter="flagged" class="rep-filter-btn px-3 py-1 rounded-lg text-xs font-bold text-slate-500">Flagged Only</button>
+            </div>
+          </div>
+          <div id="repReviewList" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-4 px-4 text-center text-xs text-slate-500 dark:text-slate-400">
+    IELTS Band 8 Lexicon (103 items) · Saved offline in your browser under <code>ieltsBand8Lexicon_v2</code>.
+  </footer>
+
+  <!-- SUBMIT CONFIRMATION MODAL -->
+  <div id="submitModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-2xl p-6 shadow-xl border border-slate-200 dark:border-slate-700">
+      <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">Submit Timed Exam?</h3>
+      <p id="submitModalText" class="text-sm text-slate-600 dark:text-slate-300 mt-2"></p>
+      <div class="mt-5 flex justify-end gap-2.5">
+        <button id="btnModalCancel" type="button" class="min-h-[40px] px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-bold">Keep Working</button>
+        <button id="btnModalConfirm" type="button" class="min-h-[40px] px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold">Submit &amp; Grade</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       1. FULL 103-ITEM VOCABULARY & EXPRESSIONS DATABASE (ZERO TRUNCATION)
+       ===================================================================== */
+    const LEXICON = [
+      // A. Change & Policy (13 items)
+      { id:1, term:"deteriorate", ipa:"/dɪˈtɪəriəreɪt/", pos:"verb (intransitive)", category:"Change & Policy", contextTag:"Writing & Speaking", isNew:true, explanation:"To become progressively worse in quality, health, or condition on its own.", grammarNote:"Intransitive — takes NO direct object. Say 'Air quality deteriorated', never 'Policies deteriorated air quality'.", directAntonym:"improve", antonymNote:"Conceptual opposite of ameliorate, but use 'improve' as the exact intransitive mirror.", collocations:["deteriorate rapidly","deteriorating infrastructure","health deteriorates"], examples:["Urban air quality **deteriorated** sharply after the coal plants reopened.","My grandmother's eyesight began to **deteriorate** in her late seventies."] },
+      { id:2, term:"ameliorate", ipa:"/əˈmiːliəreɪt/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:true, explanation:"To make a bad, unsatisfactory, or harmful situation better.", grammarNote:"Transitive — TAKES a direct object (usually a problem or negative condition).", directAntonym:"exacerbate / aggravate", antonymNote:"Pair with 'exacerbate' or 'aggravate'—both take a direct object.", collocations:["ameliorate poverty","ameliorate living conditions","ameliorate the impact"], examples:["Targeted housing grants helped **ameliorate** the burden on displaced families.","Public transit upgrades can substantially **ameliorate** daily commuter congestion."] },
+      { id:3, term:"exacerbate", ipa:"/ɪɡˈzæsəbeɪt/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:true, explanation:"To make a problem, crisis, or negative situation significantly worse.", grammarNote:"Transitive — TAKES a direct object (e.g., exacerbate inequality / a crisis).", directAntonym:"ameliorate / alleviate", antonymNote:"Exact transitive mirror of 'ameliorate'.", collocations:["exacerbate inequality","exacerbate the crisis","exacerbate tensions"], examples:["Unchecked deforestation continues to **exacerbate** soil erosion and flooding.","Delaying interest-rate adjustments may **exacerbate** rising inflation."] },
+      { id:4, term:"mitigate", ipa:"/ˈmɪtɪɡeɪt/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing & Speaking", isNew:false, explanation:"To lessen the severity, pain, or negative impact of something.", grammarNote:"Transitive — TAKES a direct object (mitigate risk / damage / effects).", directAntonym:"aggravate", collocations:["mitigate the risks","mitigate climate change","mitigate the impact"], examples:["Coastal cities are building seawalls to **mitigate** the risk of storm surges.","Flexible work policies help **mitigate** burnout among working parents."] },
+      { id:5, term:"alleviate", ipa:"/əˈliːvieɪt/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To ease or relieve suffering, poverty, congestion, or hardship.", grammarNote:"Transitive — TAKES a direct object (alleviate poverty / stress / pain).", directAntonym:"intensify", collocations:["alleviate poverty","alleviate traffic congestion","alleviate suffering"], examples:["International food aid was dispatched to **alleviate** famine in the region.","Opening a bypass road should **alleviate** rush-hour bottlenecks."] },
+      { id:6, term:"aggravate", ipa:"/ˈæɡrəveɪt/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing & Speaking", isNew:false, explanation:"To make an already serious problem or annoyance even worse.", grammarNote:"Transitive — TAKES a direct object (aggravate a problem / injury).", directAntonym:"mitigate", collocations:["aggravate the situation","aggravate an injury","aggravate tensions"], examples:["Cutting funding for community clinics will only **aggravate** hospital overcrowding.","He managed to **aggravate** his knee injury by jogging too soon."] },
+      { id:7, term:"curb", ipa:"/kɜːb/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To restrain, limit, or keep something harmful under control.", grammarNote:"Transitive — TAKES a direct object (curb emissions / inflation / spending).", directAntonym:"unleash", collocations:["curb carbon emissions","curb inflation","curb excessive spending"], examples:["Strict zoning laws were introduced to **curb** uncontrolled urban sprawl.","Higher fuel taxes aim to **curb** unnecessary car journeys."] },
+      { id:8, term:"stagnate", ipa:"/stæɡˈneɪt/", pos:"verb (intransitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To stop growing, developing, or making progress; to become flat.", grammarNote:"Intransitive — takes NO direct object (wages stagnate, economies stagnate).", directAntonym:"flourish", collocations:["economy stagnates","wages stagnate","career stagnates"], examples:["Without steady innovation, domestic productivity tends to **stagnate**.","Real wages **stagnated** for nearly a decade following the recession."] },
+      { id:9, term:"escalate", ipa:"/ˈeskəleɪt/", pos:"verb (intransitive/transitive)", category:"Change & Policy", contextTag:"Writing & Speaking", isNew:false, explanation:"To increase rapidly in intensity, cost, scale, or seriousness.", grammarNote:"Can be intransitive (costs escalate) or transitive (escalate a dispute).", directAntonym:"diminish", collocations:["escalate rapidly","escalating costs","escalate a conflict"], examples:["Construction costs began to **escalate** due to global supply-chain delays.","Peacekeepers worked quickly to stop the border dispute from **escalating**."] },
+      { id:10, term:"diminish", ipa:"/dɪˈmɪnɪʃ/", pos:"verb (intransitive/transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To become smaller, weaker, or less important over time.", grammarNote:"Usually intransitive (influence diminishes) or transitive (diminish trust).", directAntonym:"escalate", collocations:["diminish in importance","diminishing returns","diminish trust"], examples:["Public trust in traditional media has **diminished** over the past decade.","Nothing should **diminish** the significance of her scientific discovery."] },
+      { id:11, term:"surge", ipa:"/sɜːdʒ/", pos:"verb (intransitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To rise suddenly and powerfully in number, volume, or intensity.", grammarNote:"Intransitive — takes NO direct object (demand surged by 40%).", directAntonym:"plummet", collocations:["surge dramatically","surge in demand","surge upward"], examples:["Online retail sales **surged** dramatically during the winter holiday season.","Demand for solar panels has **surged** as electricity tariffs climbed."] },
+      { id:12, term:"fluctuate", ipa:"/ˈflʌktʃueɪt/", pos:"verb (intransitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To rise and fall irregularly in number, price, or level.", grammarNote:"Intransitive — often followed by 'between X and Y' or 'widely'.", directAntonym:"stabilize", collocations:["fluctuate wildly","fluctuate between","fluctuating temperatures"], examples:["Global oil prices **fluctuate** wildly in response to geopolitical events.","Monthly tourist arrivals **fluctuate** between 20,000 and 85,000."] },
+      { id:13, term:"reverse", ipa:"/rɪˈvɜːs/", pos:"verb (transitive)", category:"Change & Policy", contextTag:"Writing Task 2", isNew:false, explanation:"To turn a trend, policy, or decision completely around to the opposite direction.", grammarNote:"Transitive — TAKES a direct object (reverse a trend / decision).", directAntonym:"accelerate", collocations:["reverse the trend","reverse a decision","reverse decline"], examples:["Aggressive reforestation can help **reverse** decades of habitat loss.","The council voted to **reverse** its earlier decision on parking fees."] },
+
+      // B. Argumentation (15 items)
+      { id:14, term:"substantiate", ipa:"/səbˈstænʃieɪt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To provide solid evidence or facts to prove a claim is true.", grammarNote:"Transitive — takes an object (substantiate a claim / argument).", directAntonym:"disprove", collocations:["substantiate a claim","substantiate with evidence","substantiate an argument"], examples:["Academic essays must **substantiate** every thesis point with empirical data.","Without independent audits, it is impossible to **substantiate** those profit figures."] },
+      { id:15, term:"undermine", ipa:"/ˌʌndəˈmaɪn/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing & Speaking", isNew:false, explanation:"To gradually weaken or erode someone's confidence, authority, or argument.", grammarNote:"Transitive — takes an object (undermine trust / stability).", directAntonym:"bolster", collocations:["undermine confidence","undermine credibility","undermine efforts"], examples:["Persistent misinformation can **undermine** public trust in democratic institutions.","Micromanagement tends to **undermine** employee morale over time."] },
+      { id:16, term:"bolster", ipa:"/ˈbəʊlstə/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To strengthen, support, or reinforce an argument, economy, or system.", grammarNote:"Transitive — takes an object (bolster an argument / economy).", directAntonym:"undermine", collocations:["bolster the economy","bolster an argument","bolster confidence"], examples:["Tourism grants were introduced to **bolster** the island's fragile economy.","Three peer-reviewed studies **bolster** the case for shorter workweeks."] },
+      { id:17, term:"corroborate", ipa:"/kəˈrɒbəreɪt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To confirm or give independent support to a statement, finding, or theory.", grammarNote:"Transitive — takes an object (corroborate findings / testimony).", directAntonym:"refute", collocations:["corroborate findings","corroborate a theory","corroborate evidence"], examples:["Satellite imagery **corroborated** the scientists' warnings about rapid ice melt.","Local hospital records **corroborate** the link between smog and asthma."] },
+      { id:18, term:"refute", ipa:"/rɪˈfjuːt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To prove convincingly that a claim, accusation, or theory is false.", grammarNote:"Transitive — stronger than 'deny'; requires proof or evidence.", directAntonym:"corroborate", collocations:["refute a claim","refute an argument","refute the allegation"], examples:["Economists presented wage statistics to **refute** the myth of zero growth.","She cited clear survey data to **refute** the opposing team's proposal."] },
+      { id:19, term:"acknowledge", ipa:"/əkˈnɒlɪdʒ/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing & Speaking", isNew:false, explanation:"To accept, recognize, or admit the truth or existence of something.", grammarNote:"Transitive — followed by a noun or a 'that' clause.", directAntonym:"dismiss", collocations:["widely acknowledge","acknowledge limitations","acknowledge the fact"], examples:["Most experts **acknowledge** that early childhood education yields lifelong returns.","I readily **acknowledge** that balancing work and study takes discipline."] },
+      { id:20, term:"concede", ipa:"/kənˈsiːd/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To admit reluctantly that an opposing point is true or valid.", grammarNote:"Transitive — excellent for IELTS Task 2 concession paragraphs.", directAntonym:"deny", collocations:["concede a point","concede defeat","willing to concede"], examples:["While critics **concede** that renewables are cleaner, they question grid storage.","Even sceptics had to **concede** that the new rail line reduced traffic."] },
+      { id:21, term:"scrutinize", ipa:"/ˈskruːtɪnaɪz/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To examine or inspect something very closely and critically.", grammarNote:"Transitive — do NOT add 'at' after scrutinize.", directAntonym:"overlook", collocations:["scrutinize data","closely scrutinize","scrutinize policies"], examples:["Regulators will **scrutinize** the merger to protect consumer competition.","Committees carefully **scrutinize** every line of the municipal budget."] },
+      { id:22, term:"dispel", ipa:"/dɪˈspel/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To make a doubt, myth, or mistaken belief disappear completely.", grammarNote:"Transitive — commonly paired with myth, doubt, fear, misconception.", directAntonym:"reinforce", collocations:["dispel a myth","dispel doubts","dispel misconceptions"], examples:["Public science outreach helps **dispel** common myths about vaccinations.","The transparent report succeeded in **dispel**ling rumours of insolvency."] },
+      { id:23, term:"perpetuate", ipa:"/pəˈpetʃueɪt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To cause an undesirable situation, belief, or cycle to continue indefinitely.", grammarNote:"Transitive — usually used with negative nouns (inequality, stereotypes).", directAntonym:"eradicate", collocations:["perpetuate stereotypes","perpetuate inequality","perpetuate a cycle"], examples:["Biased algorithms can unintentionally **perpetuate** existing hiring inequalities.","Sensational headlines often **perpetuate** unhelpful cultural stereotypes."] },
+      { id:24, term:"necessitate", ipa:"/nəˈsesɪteɪt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To make a particular action, change, or investment strictly necessary.", grammarNote:"Transitive — formal synonym of 'require' or 'call for'.", directAntonym:"obviate", collocations:["necessitate reform","necessitate investment","necessitate changes"], examples:["Ageing populations **necessitate** comprehensive reform of national pension schemes.","Severe droughts **necessitate** smarter irrigation infrastructure."] },
+      { id:25, term:"warrant", ipa:"/ˈwɒrənt/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To justify, merit, or clearly call for a particular action or response.", grammarNote:"Transitive — commonly used in 'warrant attention / investigation'.", directAntonym:"forbid", collocations:["warrant attention","warrant investigation","warrant concern"], examples:["The sharp rise in youth anxiety **warrants** urgent investment in school counselling.","Minor typos do not **warrant** rewriting the entire research paper."] },
+      { id:26, term:"entail", ipa:"/ɪnˈteɪl/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To involve something as a necessary or inevitable consequence or part.", grammarNote:"Transitive — often followed by a noun or gerund (-ing).", directAntonym:"exclude", collocations:["entail risks","entail significant costs","entail sacrifice"], examples:["Transitioning to green steel will **entail** substantial upfront capital investment.","Leadership **entails** making difficult decisions under uncertainty."] },
+      { id:27, term:"underscore", ipa:"/ˌʌndəˈskɔː/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To emphasize strongly or highlight the critical importance of something.", grammarNote:"Transitive — formal Band-8 alternative to 'show' or 'emphasize'.", directAntonym:"downplay", collocations:["underscore the importance","underscore the need","clearly underscore"], examples:["Recent heatwaves **underscore** the urgency of reducing urban emissions.","These literacy figures **underscore** the value of early reading programs."] },
+      { id:28, term:"exemplify", ipa:"/ɪɡˈzemplɪfaɪ/", pos:"verb (transitive)", category:"Argumentation", contextTag:"Writing Task 2", isNew:false, explanation:"To serve as a clear, typical, or outstanding example of something.", grammarNote:"Transitive — ideal for introducing IELTS Task 2 case studies.", directAntonym:"contradict", collocations:["exemplify the trend","clearly exemplify","exemplify excellence"], examples:["Singapore's public housing model **exemplifies** long-term urban planning.","Her career trajectory **exemplifies** the power of lifelong learning."] },
+
+      // C. Society & Economy (15 items)
+      { id:29, term:"affluent", ipa:"/ˈæfluənt/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Having a great deal of wealth, material prosperity, and high living standards.", grammarNote:"Used before nouns (affluent societies) or after linking verbs.", directAntonym:"impoverished", collocations:["affluent societies","affluent neighbourhoods","affluent background"], examples:["Even in **affluent** nations, affordable housing remains scarce for graduates.","She grew up in an **affluent** suburb near the coastline."] },
+      { id:30, term:"impoverished", ipa:"/ɪmˈpɒvərɪʃt/", pos:"adjective", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"Made poor or lacking essential financial, material, or natural resources.", grammarNote:"Often describes regions, households, or soil.", directAntonym:"affluent", collocations:["impoverished regions","impoverished families","impoverished soil"], examples:["Microfinance schemes help empower women in **impoverished** rural areas.","Years of monoculture farming left the farmland severely **impoverished**."] },
+      { id:31, term:"disparity", ipa:"/dɪˈspærəti/", pos:"noun", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"A noticeable and often unfair gap or inequality between groups.", grammarNote:"Countable/uncountable — usually followed by 'between X and Y'.", directAntonym:"equality", collocations:["income disparity","widening disparity","stark disparity"], examples:["Policymakers must close the widening **disparity** between urban and rural schools.","There is a stark **disparity** in life expectancy across income brackets."] },
+      { id:32, term:"equitable", ipa:"/ˈekwɪtəbl/", pos:"adjective", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"Fair, impartial, and treating everyone according to their needs.", grammarNote:"More nuanced than 'equal' — emphasizes fairness in outcomes.", directAntonym:"biased", collocations:["equitable distribution","equitable access","equitable society"], examples:["Progressive taxation fosters a more **equitable** distribution of national wealth.","Every student deserves **equitable** access to high-speed internet."] },
+      { id:33, term:"ubiquitous", ipa:"/juːˈbɪkwɪtəs/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Present, appearing, or found everywhere at the same time.", grammarNote:"Do NOT use 'very ubiquitous' — it is already an extreme adjective.", directAntonym:"rare", collocations:["become ubiquitous","ubiquitous technology","ubiquitous presence"], examples:["Smartphones have become **ubiquitous** in modern university lecture halls.","Coffee chains are practically **ubiquitous** in my city centre."] },
+      { id:34, term:"deplete", ipa:"/dɪˈpliːt/", pos:"verb (transitive)", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"To reduce the supply or quantity of a vital resource severely.", grammarNote:"Transitive — takes an object (deplete reserves / fish stocks).", directAntonym:"replenish", collocations:["deplete natural resources","deplete reserves","deplete the ozone layer"], examples:["Overfishing continues to **deplete** coastal fish populations worldwide.","Excessive pumping can rapidly **deplete** underground freshwater aquifers."] },
+      { id:35, term:"renewable", ipa:"/rɪˈnjuːəbl/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Capable of being naturally replenished and not permanently exhausted.", grammarNote:"Pairs cleanly with energy, resources, power sources.", directAntonym:"finite", collocations:["renewable energy","renewable resources","renewable sources"], examples:["Investing in **renewable** energy reduces dependence on imported fossil fuels.","Solar and wind are the fastest-growing **renewable** power sectors."] },
+      { id:36, term:"sustainable", ipa:"/səˈsteɪnəbl/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Able to be maintained long-term without causing environmental harm.", grammarNote:"Describes policies, growth, agriculture, or lifestyles.", directAntonym:"depleting", collocations:["sustainable development","sustainable agriculture","sustainable lifestyle"], examples:["Long-term prosperity depends on adopting **sustainable** urban transport.","More shoppers now prioritize **sustainable** fashion brands."] },
+      { id:37, term:"urbanization", ipa:"/ˌɜːbənaɪˈzeɪʃn/", pos:"noun", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"The rapid growth of cities as populations migrate from rural areas.", grammarNote:"Uncountable noun — takes a singular verb (urbanization increases...).", directAntonym:"counter-urbanization", collocations:["rapid urbanization","unchecked urbanization","pace of urbanization"], examples:["Rapid **urbanization** increases demand for affordable housing and clean water.","Poorly managed **urbanization** frequently worsens air quality."] },
+      { id:38, term:"demographic", ipa:"/ˌdeməˈɡræfɪk/", pos:"noun / adjective", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"A specific population segment or relating to population trends.", grammarNote:"As noun, plural is 'demographics' (shifting demographics).", directAntonym:"none (descriptive)", collocations:["demographic shift","ageing demographic","target demographic"], examples:["Many developed nations face major **demographic** shifts due to ageing citizens.","That streaming platform attracts a predominantly younger **demographic**."] },
+      { id:39, term:"incentive", ipa:"/ɪnˈsentɪv/", pos:"noun", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"A reward, benefit, or motivation encouraging someone to take action.", grammarNote:"Countable — often followed by 'to + verb' (an incentive to recycle).", directAntonym:"deterrent", collocations:["financial incentive","strong incentive","provide an incentive"], examples:["Tax rebates create a strong **incentive** for homeowners to install solar panels.","Bonuses provide an effective **incentive** to hit quarterly targets."] },
+      { id:40, term:"deterrent", ipa:"/dɪˈterənt/", pos:"noun", category:"Society & Economy", contextTag:"Writing Task 2", isNew:false, explanation:"Something that discourages people from taking an unwanted action.", grammarNote:"Countable — commonly 'act as a deterrent to crime'.", directAntonym:"incentive", collocations:["effective deterrent","act as a deterrent","strong deterrent"], examples:["High speeding fines serve as an effective **deterrent** to reckless driving.","Steep tuition fees can act as a **deterrent** to low-income applicants."] },
+      { id:41, term:"viable", ipa:"/ˈvaɪəbl/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Capable of working successfully, practically, and profitably.", grammarNote:"Pairs with alternative, option, solution, business model.", directAntonym:"unfeasible", collocations:["viable alternative","economically viable","viable solution"], examples:["Electric buses are now an economically **viable** alternative to diesel fleets.","Without local demand, the café was no longer a **viable** business."] },
+      { id:42, term:"obsolete", ipa:"/ˈɒbsəliːt/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"No longer used or produced because newer technology replaced it.", grammarNote:"Extreme adjective — avoid 'very obsolete'; use 'completely obsolete'.", directAntonym:"cutting-edge", collocations:["render obsolete","become obsolete","obsolete equipment"], examples:["Automation threatens to make certain repetitive clerical roles **obsolete**.","Cloud backups have rendered floppy disks completely **obsolete**."] },
+      { id:43, term:"resilient", ipa:"/rɪˈzɪliənt/", pos:"adjective", category:"Society & Economy", contextTag:"Writing & Speaking", isNew:false, explanation:"Able to withstand shocks and recover quickly from difficulties.", grammarNote:"Describes people, ecosystems, economies, or infrastructure.", directAntonym:"fragile", collocations:["resilient economy","resilient infrastructure","remarkably resilient"], examples:["Diverse export sectors make a national economy far more **resilient** to shocks.","Children often prove remarkably **resilient** when given strong emotional support."] },
+
+      // D. Education & Tech (15 items)
+      { id:44, term:"pedagogical", ipa:"/ˌpedəˈɡɒdʒɪkl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"Relating to the methods, strategies, and theory of teaching.", grammarNote:"Attributive adjective — used directly before nouns.", directAntonym:"unstructured", collocations:["pedagogical approach","pedagogical framework","pedagogical training"], examples:["Sound **pedagogical** design balances lectures with hands-on problem solving.","Universities invest in **pedagogical** training for new lecturers."] },
+      { id:45, term:"proficiency", ipa:"/prəˈfɪʃnsi/", pos:"noun", category:"Education & Tech", contextTag:"Writing & Speaking", isNew:false, explanation:"A high degree of skill, competence, or fluency in a field or language.", grammarNote:"Followed by 'in' (proficiency in English / data analysis).", directAntonym:"incompetence", collocations:["language proficiency","high proficiency","digital proficiency"], examples:["Demonstrating strong English **proficiency** opens doors to global scholarships.","Consistent speaking practice builds **proficiency** far faster than cramming."] },
+      { id:46, term:"autonomous", ipa:"/ɔːˈtɒnəməs/", pos:"adjective", category:"Education & Tech", contextTag:"Writing & Speaking", isNew:false, explanation:"Acting independently and having freedom to govern oneself.", grammarNote:"Describes both independent learners and self-driving vehicles.", directAntonym:"dependent", collocations:["autonomous learner","autonomous vehicles","fully autonomous"], examples:["University encourages students to become **autonomous** thinkers and researchers.","**Autonomous** delivery drones are being trialled in remote mountain towns."] },
+      { id:47, term:"versatile", ipa:"/ˈvɜːsətaɪl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing & Speaking", isNew:false, explanation:"Able to adapt smoothly to many different functions, roles, or tasks.", grammarNote:"Positive tone — great for describing skills, tools, or software.", directAntonym:"rigid", collocations:["versatile tool","versatile skill set","highly versatile"], examples:["Coding has become a remarkably **versatile** skill across science and business.","Tablets are **versatile** devices for reading, sketching, and video calls."] },
+      { id:48, term:"pragmatic", ipa:"/præɡˈmætɪk/", pos:"adjective", category:"Education & Tech", contextTag:"Writing & Speaking", isNew:false, explanation:"Dealing with issues sensibly and realistically rather than theoretically.", grammarNote:"Pairs with approach, solution, compromise, leader.", directAntonym:"idealistic", collocations:["pragmatic approach","pragmatic solution","pragmatic compromise"], examples:["The minister took a **pragmatic** approach to balancing budgets with welfare.","We need a **pragmatic** study timetable that leaves room for rest."] },
+      { id:49, term:"conducive", ipa:"/kənˈdjuːsɪv/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"Making a particular positive situation or outcome likely or easy.", grammarNote:"ALWAYS followed by 'to' + noun/gerund (conducive to learning).", directAntonym:"detrimental", collocations:["conducive to learning","conducive environment","conducive to growth"], examples:["Quiet, well-lit libraries provide an environment **conducive** to deep focus.","Stable regulations are **conducive** to long-term business investment."] },
+      { id:50, term:"detrimental", ipa:"/ˌdetrɪˈmentl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"Causing clear harm, damage, or negative consequences.", grammarNote:"ALWAYS followed by 'to' (detrimental to health / academic performance).", directAntonym:"conducive", collocations:["detrimental effect","detrimental to health","profoundly detrimental"], examples:["Excessive late-night screen use is **detrimental** to sleep quality.","Prolonged stress can have a **detrimental** impact on concentration."] },
+      { id:51, term:"pivotal", ipa:"/ˈpɪvətl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"Of crucial importance in determining the success or direction of something.", grammarNote:"Pairs with role, moment, factor, turning point.", directAntonym:"marginal", collocations:["play a pivotal role","pivotal moment","pivotal factor"], examples:["Teachers play a **pivotal** role in shaping students' lifelong curiosity.","The 1990s marked a **pivotal** turning point for global connectivity."] },
+      { id:52, term:"paramount", ipa:"/ˈpærəmaʊnt/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"More important than anything else; of supreme priority.", grammarNote:"Common frame: 'of paramount importance' (do not use 'very paramount').", directAntonym:"negligible", collocations:["of paramount importance","paramount priority","remain paramount"], examples:["Patient data privacy is of **paramount** importance in digital healthcare.","Safety must remain **paramount** when designing automated transit systems."] },
+      { id:53, term:"negligible", ipa:"/ˈneɡlɪdʒəbl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"So small, minor, or insignificant as to be safely ignored.", grammarNote:"Describes amounts, risks, effects, or differences.", directAntonym:"paramount", collocations:["negligible effect","negligible risk","virtually negligible"], examples:["The policy had a **negligible** effect on overall inflation rates.","Upgrading the font size produced a **negligible** increase in file size."] },
+      { id:54, term:"indispensable", ipa:"/ˌɪndɪˈspensəbl/", pos:"adjective", category:"Education & Tech", contextTag:"Writing & Speaking", isNew:false, explanation:"Absolutely essential and impossible to do without.", grammarNote:"Often followed by 'to' or 'for' (indispensable for success).", directAntonym:"dispensable", collocations:["indispensable tool","indispensable part","prove indispensable"], examples:["Digital literacy has become an **indispensable** requirement in modern careers.","My calendar app is **indispensable** for juggling work and exams."] },
+      { id:55, term:"unprecedented", ipa:"/ʌnˈpresɪdentɪd/", pos:"adjective", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"Never done, seen, or experienced before in history.", grammarNote:"Powerful modifier for growth, scale, challenge, demand.", directAntonym:"familiar", collocations:["unprecedented scale","unprecedented growth","unprecedented challenge"], examples:["Artificial intelligence is advancing at an **unprecedented** pace.","The pandemic placed **unprecedented** strain on global healthcare systems."] },
+      { id:56, term:"streamline", ipa:"/ˈstriːmlaɪn/", pos:"verb (transitive)", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"To simplify and modernize a system or process to make it faster and more efficient.", grammarNote:"Transitive — takes an object (streamline operations / workflow).", directAntonym:"complicate", collocations:["streamline processes","streamline operations","streamline workflow"], examples:["Cloud software helped **streamline** hospital appointment scheduling.","Automating invoicing can **streamline** administrative work for small firms."] },
+      { id:57, term:"proliferate", ipa:"/prəˈlɪfəreɪt/", pos:"verb (intransitive)", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"To multiply or spread rapidly in large numbers.", grammarNote:"Intransitive — takes NO direct object (apps proliferated quickly).", directAntonym:"dwindle", collocations:["rapidly proliferate","continue to proliferate","apps proliferate"], examples:["Free online courses have **proliferated** rapidly over the last decade.","Electric scooters began to **proliferate** across European city centres."] },
+      { id:58, term:"obfuscate", ipa:"/ˈɒbfʌskeɪt/", pos:"verb (transitive)", category:"Education & Tech", contextTag:"Writing Task 2", isNew:false, explanation:"To deliberately make an issue, message, or fact unclear and confusing.", grammarNote:"Transitive — formal C2/Band 8+ verb (opposite of 'clarify').", directAntonym:"clarify", collocations:["obfuscate the truth","obfuscate the issue","deliberately obfuscate"], examples:["Overly technical jargon can **obfuscate** simple policy recommendations.","Complex legal disclaimers often **obfuscate** consumer rights."] },
+
+      // E. Nuanced Adjectives (15 items)
+      { id:59, term:"transient", ipa:"/ˈtrænziənt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Lasting only for a short time; temporary and fleeting.", grammarNote:"Formal contrast to 'perennial' or 'permanent'.", directAntonym:"perennial", collocations:["transient nature","transient phenomenon","transient population"], examples:["Viral social-media trends are typically **transient** rather than lasting.","Tourists form a large **transient** population in coastal resort towns."] },
+      { id:60, term:"perennial", ipa:"/pəˈreniəl/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Lasting indefinitely or recurring continuously year after year.", grammarNote:"Often used with 'problem', 'challenge', 'debate', 'favourite'.", directAntonym:"transient", collocations:["perennial problem","perennial debate","perennial challenge"], examples:["Traffic congestion remains a **perennial** challenge for expanding megacities.","Balancing privacy with security is a **perennial** debate in tech policy."] },
+      { id:61, term:"innate", ipa:"/ɪˈneɪt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing & Speaking", isNew:false, explanation:"Inborn and present naturally from birth rather than learned.", grammarNote:"Pairs with ability, curiosity, talent, instinct.", directAntonym:"acquired", collocations:["innate ability","innate curiosity","innate talent"], examples:["Young children possess an **innate** curiosity about how the world works.","While **innate** talent helps, deliberate practice builds mastery."] },
+      { id:62, term:"inherent", ipa:"/ɪnˈhɪərənt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Existing as a permanent, built-in, inseparable characteristic of something.", grammarNote:"Followed by 'in' (risks inherent in the system).", directAntonym:"external", collocations:["inherent risk","inherent flaw","inherent in"], examples:["There is an **inherent** risk in relying on a single energy supplier.","Bias can be **inherent** in datasets collected from unrepresentative samples."] },
+      { id:63, term:"acute", ipa:"/əˈkjuːt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Extremely severe, intense, or urgent (usually sharp and immediate).", grammarNote:"Contrast with 'chronic' (long-lasting and recurring).", directAntonym:"chronic", collocations:["acute shortage","acute crisis","acute awareness"], examples:["Remote hospitals face an **acute** shortage of trained paediatricians.","The sudden drought triggered an **acute** water crisis in southern provinces."] },
+      { id:64, term:"chronic", ipa:"/ˈkrɒnɪk/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Persisting for a very long time or constantly recurring.", grammarNote:"Describes illnesses, shortages, congestion, or underfunding.", directAntonym:"acute", collocations:["chronic illness","chronic stress","chronic underfunding"], examples:["Sedentary office lifestyles contribute to rising rates of **chronic** illness.","**Chronic** underfunding has eroded the quality of regional rail services."] },
+      { id:65, term:"tangible", ipa:"/ˈtændʒəbl/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Real, concrete, measurable, or capable of being touched/seen.", grammarNote:"Pairs with benefits, results, evidence, progress.", directAntonym:"intangible", collocations:["tangible results","tangible benefits","tangible progress"], examples:["Renewable investments are already delivering **tangible** job growth.","Voters want **tangible** improvements in public transport reliability."] },
+      { id:66, term:"intangible", ipa:"/ɪnˈtændʒəbl/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Unable to be touched or physically measured; abstract yet valuable.", grammarNote:"Often refers to culture, morale, trust, reputation.", directAntonym:"tangible", collocations:["intangible heritage","intangible benefits","intangible value"], examples:["Community festivals offer **intangible** benefits like stronger social trust.","A company's reputation is often its most valuable **intangible** asset."] },
+      { id:67, term:"prevalent", ipa:"/ˈprevələnt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Widespread or commonly encountered in a particular area or time.", grammarNote:"Followed by 'among' or 'in' (prevalent among teenagers).", directAntonym:"sporadic", collocations:["increasingly prevalent","widely prevalent","prevalent among"], examples:["Hybrid working has become **prevalent** across knowledge-based industries.","Multigenerational households remain **prevalent** in many Asian cities."] },
+      { id:68, term:"sporadic", ipa:"/spəˈrædɪk/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing & Speaking", isNew:false, explanation:"Occurring at irregular, scattered, and infrequent intervals.", grammarNote:"Strong contrast to 'prevalent' or 'consistent'.", directAntonym:"prevalent", collocations:["sporadic outbreaks","sporadic attendance","sporadic rain"], examples:["**Sporadic** maintenance delays disrupted evening commuter trains all week.","She made only **sporadic** progress until she set a daily study routine."] },
+      { id:69, term:"stringent", ipa:"/ˈstrɪndʒənt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Strict, precise, and rigorously enforced (rules, standards, checks).", grammarNote:"Formal Band-8 upgrade for 'strict'.", directAntonym:"lenient", collocations:["stringent regulations","stringent standards","stringent measures"], examples:["Factories must comply with **stringent** air-quality standards to avoid fines.","The university enforces **stringent** academic-integrity policies."] },
+      { id:70, term:"lenient", ipa:"/ˈliːniənt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing & Speaking", isNew:false, explanation:"Merciful, permissive, or not strict in imposing rules or penalties.", grammarNote:"Often followed by 'on' or 'toward' (lenient on first-time offenders).", directAntonym:"stringent", collocations:["lenient approach","lenient penalties","overly lenient"], examples:["Critics argued that the environmental fines were far too **lenient**.","Our tutor is quite **lenient** with deadlines if you communicate early."] },
+      { id:71, term:"plausible", ipa:"/ˈplɔːzəbl/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing & Speaking", isNew:false, explanation:"Seeming reasonable, believable, or likely to be true.", grammarNote:"Pairs with explanation, theory, scenario, hypothesis.", directAntonym:"dubious", collocations:["plausible explanation","plausible scenario","sound plausible"], examples:["Analysts put forward a **plausible** explanation for the sudden drop in exports.","Her proposal sounded completely **plausible** during the team briefing."] },
+      { id:72, term:"dubious", ipa:"/ˈdjuːbiəs/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing & Speaking", isNew:false, explanation:"Hesitating, doubtful, or questionable in reliability and honesty.", grammarNote:"Strong formal word for evaluating weak claims in essays.", directAntonym:"plausible", collocations:["dubious claims","dubious value","deeply dubious"], examples:["Consumers should remain cautious of **dubious** health claims made online.","The report relied on **dubious** statistics from an unverified blog."] },
+      { id:73, term:"salient", ipa:"/ˈseɪliənt/", pos:"adjective", category:"Nuanced Adjectives", contextTag:"Writing Task 2", isNew:false, explanation:"Most noticeable, prominent, and directly relevant to a discussion.", grammarNote:"Pairs with points, features, facts, issues.", directAntonym:"obscure", collocations:["salient features","salient points","most salient"], examples:["The summary effectively highlighted the three most **salient** policy risks.","Good presentations focus strictly on **salient** findings."] },
+
+      // F. Collocations (15 items)
+      { id:74, term:"a double-edged sword", ipa:"/ə ˌdʌbl ˈedʒd sɔːd/", pos:"collocation", category:"Collocations", contextTag:"Writing & Speaking", isNew:false, explanation:"Something that offers clear benefits while also carrying serious drawbacks.", grammarNote:"Usually follows 'be' or 'act as'.", directAntonym:"unmitigated blessing", collocations:["prove a double-edged sword","act as a double-edged sword"], examples:["Social media is **a double-edged sword**: it connects people yet fuels misinformation.","Remote work is **a double-edged sword**—flexible yet occasionally isolating."] },
+      { id:75, term:"strike a balance", ipa:"/straɪk ə ˈbæləns/", pos:"collocation", category:"Collocations", contextTag:"Writing & Speaking", isNew:false, explanation:"To find a fair and sensible middle ground between two competing goals.", grammarNote:"Common frame: 'strike a balance between X and Y'.", directAntonym:"go to extremes", collocations:["strike a balance between","strike the right balance"], examples:["Governments must **strike a balance** between economic growth and conservation.","I try to **strike a balance** between disciplined study and downtime."] },
+      { id:76, term:"bridge the gap", ipa:"/brɪdʒ ðə ɡæp/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To reduce or connect a divide between two groups, levels, or regions.", grammarNote:"Followed by 'between X and Y'.", directAntonym:"widen the divide", collocations:["bridge the gap between","bridge the digital gap"], examples:["Vocational courses help **bridge the gap** between university theory and job demands.","Public broadband aims to **bridge the gap** between rural and urban learners."] },
+      { id:77, term:"stem the tide", ipa:"/stem ðə taɪd/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To stop or slow down the spread of something unwanted or overwhelming.", grammarNote:"Followed by 'of + noun' (stem the tide of misinformation).", directAntonym:"fuel the surge", collocations:["stem the tide of","help stem the tide"], examples:["Digital-literacy classes help **stem the tide** of online scams.","New conservation patrols aim to **stem the tide** of illegal logging."] },
+      { id:78, term:"exert a profound influence", ipa:"/ɪɡˈzɜːt ə prəˈfaʊnd ˈɪnfluəns/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To have a very deep, lasting, and powerful effect on something.", grammarNote:"Always use preposition 'on' after influence.", directAntonym:"have zero impact", collocations:["exert a profound influence on"], examples:["Early role models **exert a profound influence** on a child's confidence.","Algorithmic feeds **exert a profound influence** on modern news habits."] },
+      { id:79, term:"pose a formidable challenge", ipa:"/pəʊz ə ˈfɔːmɪdəbl ˈtʃælɪndʒ/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To present an intimidating, complex, and demanding obstacle.", grammarNote:"Use 'pose' (never 'make') with challenge.", directAntonym:"offer a simple task", collocations:["pose a formidable challenge to"], examples:["Decarbonizing aviation continues to **pose a formidable challenge** to engineers.","Rapid population ageing **poses a formidable challenge** for healthcare budgets."] },
+      { id:80, term:"yield tangible results", ipa:"/jiːld ˈtændʒəbl rɪˈzʌlts/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To produce concrete, visible, and measurable outcomes.", grammarNote:"Formal Band-8 upgrade for 'give good results'.", directAntonym:"prove futile", collocations:["begin to yield tangible results"], examples:["Preventative health campaigns take years to **yield tangible results**.","Her consistent speaking drills finally **yielded tangible results**."] },
+      { id:81, term:"bear the brunt of", ipa:"/beə ðə brʌnt ɒv/", pos:"collocation", category:"Collocations", contextTag:"Writing & Speaking", isNew:false, explanation:"To suffer the worst impact or heaviest share of a difficult situation.", grammarNote:"Followed by a negative noun (crisis, inflation, storm).", directAntonym:"be shielded from", collocations:["bear the brunt of the crisis","bear the brunt of inflation"], examples:["Low-income households often **bear the brunt of** rising energy prices.","Coastal villages **bore the brunt of** the seasonal typhoon."] },
+      { id:82, term:"render something obsolete", ipa:"/ˈrendə ˈsʌmθɪŋ ˈɒbsəliːt/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To cause a tool, skill, or system to become outdated and useless.", grammarNote:"Structure: render + object + adjective.", directAntonym:"modernize something", collocations:["render jobs obsolete","render technology obsolete"], examples:["High-speed rail can **render** short-haul regional flights **obsolete**.","Rapid automation may **render** manual data entry **obsolete**."] },
+      { id:83, term:"take precedence over", ipa:"/teɪk ˈpresɪdəns ˈəʊvə/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To be treated as more urgent or important than something else.", grammarNote:"Pattern: A takes precedence over B.", directAntonym:"take a back seat to", collocations:["take precedence over profit","take precedence over speed"], examples:["Public safety must always **take precedence over** commercial convenience.","During finals week, revision **takes precedence over** social outings."] },
+      { id:84, term:"pave the way for", ipa:"/peɪv ðə weɪ fɔː/", pos:"collocation", category:"Collocations", contextTag:"Writing & Speaking", isNew:false, explanation:"To create the conditions that make a future breakthrough or change possible.", grammarNote:"Always followed by 'for' + noun/gerund.", directAntonym:"stand in the way of", collocations:["pave the way for innovation","pave the way for reform"], examples:["Breakthroughs in battery chemistry **pave the way for** affordable EVs.","Early pilot schemes **paved the way for** nationwide recycling laws."] },
+      { id:85, term:"address the root cause", ipa:"/əˈdres ðə ruːt kɔːz/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"To tackle the fundamental origin of a problem rather than just its symptoms.", grammarNote:"Use verb 'address' or 'tackle' (not 'fix').", directAntonym:"treat only symptoms", collocations:["fail to address the root cause","directly address the root cause"], examples:["Short-term subsidies rarely **address the root cause** of chronic unemployment.","Effective urban design must **address the root cause** of car dependency."] },
+      { id:86, term:"compelling evidence", ipa:"/kəmˈpelɪŋ ˈevɪdəns/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"Strong, convincing, and hard-to-refute proof supporting a claim.", grammarNote:"Evidence is uncountable — never say 'an evidence'.", directAntonym:"flimsy evidence", collocations:["present compelling evidence","growing body of compelling evidence"], examples:["Scientists presented **compelling evidence** linking air pollution to heart disease.","There is **compelling evidence** that bilingualism enhances cognitive flexibility."] },
+      { id:87, term:"widespread consensus", ipa:"/ˈwaɪdspred kənˈsensəs/", pos:"collocation", category:"Collocations", contextTag:"Writing Task 2", isNew:false, explanation:"Broad, general agreement shared by most experts or members of society.", grammarNote:"Usually uncountable — 'there is widespread consensus that...'.", directAntonym:"fierce disagreement", collocations:["widespread consensus among experts","reach a widespread consensus"], examples:["There is **widespread consensus** that renewable grids are essential.","Delegates struggled to reach a **widespread consensus** on emissions targets."] },
+      { id:88, term:"stark contrast", ipa:"/stɑːk ˈkɒntrɑːst/", pos:"collocation", category:"Collocations", contextTag:"Writing & Speaking", isNew:false, explanation:"A very sharp, unmistakable, and dramatic difference between two things.", grammarNote:"Common frames: 'stand in stark contrast to' / 'in stark contrast,'.", directAntonym:"close similarity", collocations:["stand in stark contrast to","in stark contrast"], examples:["Modern glass towers stand in **stark contrast** to the historic stone harbour.","Urban internet speeds sit in **stark contrast** to rural connectivity."] },
+
+      // G. Speaking Expressions (15 items)
+      { id:89, term:"to be brutally honest", ipa:"/tə bi ˈbruːtəli ˈɒnɪst/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Used to introduce a candid, unfiltered, or slightly harsh opinion.", grammarNote:"Best for IELTS Speaking Parts 1 & 3 (avoid in formal essays).", directAntonym:"to sugar-coat it", collocations:["to be brutally honest, I think..."], examples:["**To be brutally honest**, I found the sequel far slower than the original film.","**To be brutally honest**, most commuters only care about punctuality."] },
+      { id:90, term:"as far as I can gather", ipa:"/æz fɑːr æz aɪ kæn ˈɡæðə/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Based on the information I have heard or observed so far.", grammarNote:"Natural hedging opener for Speaking Part 3 speculation.", directAntonym:"for certain", collocations:["as far as I can gather, ..."], examples:["**As far as I can gather**, the council plans to pedestrianize the high street.","**As far as I can gather**, younger graduates value flexibility over prestige."] },
+      { id:91, term:"it goes without saying", ipa:"/ɪt ɡəʊz wɪðˈaʊt ˈseɪɪŋ/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Used to introduce an obvious truth that everyone already agrees with.", grammarNote:"Followed by 'that + clause'.", directAntonym:"surprisingly enough", collocations:["it goes without saying that..."], examples:["**It goes without saying** that regular sleep improves focus before exams.","**It goes without saying** that clean water is a basic human right."] },
+      { id:92, term:"by and large", ipa:"/baɪ ənd lɑːdʒ/", pos:"expression", category:"Speaking Expressions", contextTag:"Writing & Speaking", isNew:false, explanation:"In general; taking everything into account.", grammarNote:"Polished idiomatic alternative to 'mostly' or 'generally'.", directAntonym:"in isolated cases", collocations:["by and large, ..."], examples:["**By and large**, public transport in my hometown is clean and punctual.","**By and large**, consumers respond positively to transparent pricing."] },
+      { id:93, term:"off the top of my head", ipa:"/ɒf ðə tɒp ɒv maɪ hed/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Answering spontaneously from memory without checking notes.", grammarNote:"Ideal when estimating numbers in Speaking Part 1.", directAntonym:"after checking carefully", collocations:["off the top of my head, I'd say..."], examples:["**Off the top of my head**, I'd say there are about fifteen cafés nearby.","I can't recall the exact year **off the top of my head**, maybe 2019."] },
+      { id:94, term:"give or take", ipa:"/ɡɪv ɔː teɪk/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Approximately; allowing for a small margin more or less.", grammarNote:"Placed after a number or duration (five years, give or take).", directAntonym:"precisely", collocations:["give or take a few","give or take a minute"], examples:["It takes about forty minutes to cycle to campus, **give or take** five minutes.","I've lived in this neighbourhood for ten years, **give or take**."] },
+      { id:95, term:"food for thought", ipa:"/fuːd fə θɔːt/", pos:"expression", category:"Speaking Expressions", contextTag:"Writing & Speaking", isNew:false, explanation:"An interesting idea or fact that is worth thinking about carefully.", grammarNote:"Uncountable idiom — never say 'foods for thought'.", directAntonym:"forgettably trivial", collocations:["give someone food for thought","plenty of food for thought"], examples:["That documentary on fast fashion gave me plenty of **food for thought**.","The professor's final question left the audience with **food for thought**."] },
+      { id:96, term:"a far cry from", ipa:"/ə fɑː kraɪ frɒm/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Completely different from and usually much better or worse than something.", grammarNote:"Used to compare past vs. present in Speaking Part 2.", directAntonym:"identical to", collocations:["be a far cry from"], examples:["Modern smartphones are **a far cry from** the chunky handsets of the 1990s.","My quiet hometown is **a far cry from** the bustle of London."] },
+      { id:97, term:"in the grand scheme of things", ipa:"/ɪn ðə ɡrænd skiːm ɒv θɪŋz/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"When viewed in the broadest possible context or long-term perspective.", grammarNote:"Great rhetorical phrase for zooming out in Part 3.", directAntonym:"in the tiny detail", collocations:["in the grand scheme of things, ..."], examples:["**In the grand scheme of things**, missing one bus is hardly a disaster.","**In the grand scheme of things**, mental health outweighs minor deadlines."] },
+      { id:98, term:"see eye to eye", ipa:"/siː aɪ tuː aɪ/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"To agree completely with someone's opinion or viewpoint.", grammarNote:"Often used in the negative ('don't always see eye to eye').", directAntonym:"clash constantly", collocations:["see eye to eye on","rarely see eye to eye"], examples:["My brother and I don't always **see eye to eye** on music, yet we get along well.","The two architects quickly realised they **saw eye to eye** on sustainability."] },
+      { id:99, term:"out of the blue", ipa:"/aʊt ɒv ðə bluː/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"Happening suddenly and completely unexpectedly.", grammarNote:"Natural storytelling phrase for Speaking Part 2.", directAntonym:"as anticipated", collocations:["happen out of the blue","appear out of the blue"], examples:["An old school friend texted me completely **out of the blue** last weekend.","The sudden announcement of a paid holiday came **out of the blue**."] },
+      { id:100, term:"keep abreast of", ipa:"/kiːp əˈbrest ɒv/", pos:"expression", category:"Speaking Expressions", contextTag:"Writing & Speaking", isNew:false, explanation:"To stay up to date with the latest news, trends, or developments.", grammarNote:"Always followed by 'of' (keep abreast of developments).", directAntonym:"fall behind on", collocations:["keep abreast of the latest","keep abreast of developments"], examples:["Journalists read widely to **keep abreast of** global economic shifts.","Podcasts make it easy to **keep abreast of** scientific breakthroughs."] },
+      { id:101, term:"broaden one's horizons", ipa:"/ˈbrɔːdn wʌnz həˈraɪznz/", pos:"expression", category:"Speaking Expressions", contextTag:"Writing & Speaking", isNew:false, explanation:"To expand one's cultural awareness, knowledge, and outlook on life.", grammarNote:"Adapt the pronoun naturally (broaden my/their horizons).", directAntonym:"narrow one's outlook", collocations:["broaden my horizons","help broaden one's horizons"], examples:["Studying abroad for a semester really helped **broaden my horizons**.","Reading translated fiction is an effortless way to **broaden your horizons**."] },
+      { id:102, term:"stand the test of time", ipa:"/stænd ðə test ɒv taɪm/", pos:"expression", category:"Speaking Expressions", contextTag:"Writing & Speaking", isNew:false, explanation:"To remain popular, respected, or durable for many years or generations.", grammarNote:"Ideal for describing classic books, buildings, or music.", directAntonym:"fade quickly", collocations:["continue to stand the test of time"], examples:["Well-crafted acoustic guitars easily **stand the test of time**.","Classic novels **stand the test of time** because their themes stay universal."] },
+      { id:103, term:"play devil's advocate", ipa:"/pleɪ ˈdevlz ˈædvəkət/", pos:"expression", category:"Speaking Expressions", contextTag:"Speaking", isNew:false, explanation:"To intentionally argue the opposite side just to test an idea or spark debate.", grammarNote:"Excellent opener in Speaking Part 3 discussions.", directAntonym:"agree uncritically", collocations:["just to play devil's advocate"], examples:["Just to **play devil's advocate**, wouldn't longer school days tire students out?","My tutor likes to **play devil's advocate** to sharpen our counterarguments."] }
+    ];
+
+    /* =====================================================================
+       2. ANTONYM PAIRING ROUNDS (6 × 5 = 30 PAIRS) & MIRROR CHECK (10 Qs)
+       ===================================================================== */
+    const ANTONYM_ROUNDS = [
+      {
+        id: 'r1', title: 'Round 1: Change & Severity', featured: true,
+        pairs: [
+          { a:'ameliorate', aTag:'verb · trans.', b:'exacerbate', bTag:'verb · trans.', role:'Both transitive — act on a negative situation / direct object.', exA:'Grants helped **ameliorate** housing costs.', exB:'Delays may **exacerbate** the shortage.' },
+          { a:'deteriorate', aTag:'verb · intrans.', b:'improve', bTag:'verb · intrans.', role:'Both intransitive — condition changes on its own (no direct object).', exA:'Air quality **deteriorated** rapidly.', exB:'Air quality **improved** after reforms.' },
+          { a:'mitigate', aTag:'verb · trans.', b:'aggravate', bTag:'verb · trans.', role:'Both transitive — soften vs. worsen a problem / object.', exA:'Vaccines **mitigate** severe illness.', exB:'Ignoring it will **aggravate** the problem.' },
+          { a:'escalate', aTag:'verb', b:'diminish', bTag:'verb', role:'Rapid increase vs. gradual reduction in intensity or size.', exA:'Fuel prices began to **escalate**.', exB:'Trust slowly began to **diminish**.' },
+          { a:'surge', aTag:'verb · intrans.', b:'plummet', bTag:'verb · intrans.', role:'Both intransitive — shoot sharply up vs. drop sharply down.', exA:'Online orders **surged** in December.', exB:'Ticket sales **plummeted** overnight.' }
+        ]
+      },
+      {
+        id: 'r2', title: 'Round 2: Argumentation & Evidence',
+        pairs: [
+          { a:'bolster', aTag:'verb · trans.', b:'undermine', bTag:'verb · trans.', role:'Strengthen vs. weaken an argument, economy, or trust.', exA:'Data **bolsters** the policy case.', exB:'Rumours **undermine** public trust.' },
+          { a:'corroborate', aTag:'verb · trans.', b:'refute', bTag:'verb · trans.', role:'Confirm with evidence vs. disprove a claim.', exA:'Studies **corroborate** the finding.', exB:'Facts **refute** that misconception.' },
+          { a:'concede', aTag:'verb · trans.', b:'deny', bTag:'verb · trans.', role:'Admit reluctantly vs. reject as untrue.', exA:'Critics **concede** the plan works.', exB:'Officials **deny** any wrongdoing.' },
+          { a:'acknowledge', aTag:'verb · trans.', b:'dismiss', bTag:'verb · trans.', role:'Recognize as valid vs. brush aside without consideration.', exA:'Experts **acknowledge** the risk.', exB:'They **dismiss** early warnings.' },
+          { a:'substantiate', aTag:'verb · trans.', b:'disprove', bTag:'verb · trans.', role:'Back up with proof vs. show to be false.', exA:'Audits **substantiate** the claim.', exB:'Trials **disprove** the hypothesis.' }
+        ]
+      },
+      {
+        id: 'r3', title: 'Round 3: Society, Economy & Policy',
+        pairs: [
+          { a:'affluent', aTag:'adjective', b:'impoverished', bTag:'adjective', role:'Prosperous/wealthy vs. severely poor.', exA:'**Affluent** suburbs have green parks.', exB:'**Impoverished** regions need clinics.' },
+          { a:'stringent', aTag:'adjective', b:'lenient', bTag:'adjective', role:'Strict & rigorous vs. permissive & mild.', exA:'**Stringent** emission caps apply.', exB:'Fines were overly **lenient**.' },
+          { a:'equitable', aTag:'adjective', b:'biased', bTag:'adjective', role:'Fair & impartial vs. unfairly slanted.', exA:'Schools need **equitable** funding.', exB:'The algorithm was **biased**.' },
+          { a:'incentive', aTag:'noun', b:'deterrent', bTag:'noun', role:'Motivation to act vs. obstacle discouraging action.', exA:'Rebates act as an **incentive**.', exB:'High fines serve as a **deterrent**.' },
+          { a:'sustainable', aTag:'adjective', b:'depleting', bTag:'adjective', role:'Maintained long-term vs. draining resources away.', exA:'Solar power is **sustainable**.', exB:'Fossil reserves are **depleting**.' }
+        ]
+      },
+      {
+        id: 'r4', title: 'Round 4: Impact, Value & Significance',
+        pairs: [
+          { a:'conducive', aTag:'adjective', b:'detrimental', bTag:'adjective', role:'Both take "to" — helpful vs. harmful to a goal.', exA:'Quiet rooms are **conducive** to study.', exB:'Noise is **detrimental** to focus.' },
+          { a:'paramount', aTag:'adjective', b:'negligible', bTag:'adjective', role:'Supreme priority vs. tiny/insignificant.', exA:'Safety is **paramount**.', exB:'The error was **negligible**.' },
+          { a:'viable', aTag:'adjective', b:'unfeasible', bTag:'adjective', role:'Workable & practical vs. impossible to execute.', exA:'Wind energy is **viable**.', exB:'The bridge plan is **unfeasible**.' },
+          { a:'tangible', aTag:'adjective', b:'intangible', bTag:'adjective', role:'Concrete/measurable vs. abstract/non-physical.', exA:'The plan yielded **tangible** results.', exB:'Trust is an **intangible** asset.' },
+          { a:'indispensable', aTag:'adjective', b:'dispensable', bTag:'adjective', role:'Essential vs. easily replaced or skipped.', exA:'Wi-Fi is **indispensable** today.', exB:'Paper tickets are **dispensable**.' }
+        ]
+      },
+      {
+        id: 'r5', title: 'Round 5: Time, Frequency & Realism',
+        pairs: [
+          { a:'transient', aTag:'adjective', b:'perennial', bTag:'adjective', role:'Short-lived/fleeting vs. recurring every year.', exA:'Online fads are **transient**.', exB:'Traffic is a **perennial** issue.' },
+          { a:'prevalent', aTag:'adjective', b:'sporadic', bTag:'adjective', role:'Widespread/common vs. scattered/irregular.', exA:'Remote work is **prevalent**.', exB:'Outages were **sporadic**.' },
+          { a:'obsolete', aTag:'adjective', b:'cutting-edge', bTag:'adjective', role:'Outdated/replaced vs. ultra-modern/advanced.', exA:'Floppy disks are **obsolete**.', exB:'Labs use **cutting-edge** tools.' },
+          { a:'stagnate', aTag:'verb · intrans.', b:'flourish', bTag:'verb · intrans.', role:'Both intransitive — stop growing vs. thrive strongly.', exA:'Wages can **stagnate**.', exB:'Startups **flourish** in hubs.' },
+          { a:'plausible', aTag:'adjective', b:'dubious', bTag:'adjective', role:'Believable/reasonable vs. questionable/doubtful.', exA:'A **plausible** theory.', exB:'A **dubious** statistic.' }
+        ]
+      },
+      {
+        id: 'r6', title: 'Round 6: Mastery Verbs & Qualities',
+        pairs: [
+          { a:'alleviate', aTag:'verb · trans.', b:'intensify', bTag:'verb · trans.', role:'Ease/relieve vs. heighten/make stronger.', exA:'Aid helps **alleviate** famine.', exB:'Storms **intensify** coastal erosion.' },
+          { a:'curb', aTag:'verb · trans.', b:'unleash', bTag:'verb · trans.', role:'Hold back/restrain vs. release without limit.', exA:'Laws **curb** pollution.', exB:'Reforms **unleash** growth.' },
+          { a:'perpetuate', aTag:'verb · trans.', b:'eradicate', bTag:'verb · trans.', role:'Keep going forever vs. wipe out completely.', exA:'Myths **perpetuate** bias.', exB:'Vaccines **eradicate** polio.' },
+          { a:'innate', aTag:'adjective', b:'acquired', bTag:'adjective', role:'Born with vs. gained through learning/practice.', exA:'An **innate** curiosity.', exB:'An **acquired** fluency.' },
+          { a:'streamline', aTag:'verb · trans.', b:'complicate', bTag:'verb · trans.', role:'Simplify for speed vs. make harder/messier.', exA:'Apps **streamline** booking.', exB:'Forms **complicate** entry.' }
+        ]
+      }
+    ];
+
+    const MIRROR_CHECK_QS = [
+      { s:'Strict emission limits ___ the urban pollution.', opts:['ameliorated','deteriorated','improved'], ans:'ameliorated', why:'A policy acts on a direct object ("the urban pollution"), so a transitive verb is required. "Deteriorate" is intransitive and sounds unnatural here.' },
+      { s:'Air quality ___ rapidly after the factories opened.', opts:['deteriorated','ameliorated','exacerbated'], ans:'deteriorated', why:'No direct object follows the verb — the condition changes on its own, calling for the intransitive verb "deteriorated".' },
+      { s:'Unchecked deforestation continues to ___ soil erosion.', opts:['exacerbate','deteriorate','stagnate'], ans:'exacerbate', why:'"Soil erosion" is a direct object. Use transitive "exacerbate" (the exact grammatical mirror of "ameliorate").' },
+      { s:'Emergency food subsidies help ___ extreme poverty.', opts:['mitigate','aggravate','deteriorate'], ans:'mitigate', why:'"Mitigate" takes a direct object ("extreme poverty") and means to soften its negative impact.' },
+      { s:'Independent satellite data ___ the researchers’ predictions.', opts:['corroborated','refuted','dismissed'], ans:'corroborated', why:'To confirm a prediction with evidence, use "corroborated" (direct antonym of "refuted").' },
+      { s:'Demand for solar panels ___ by 40% after the rebate launched.', opts:['surged','ameliorated','curbed'], ans:'surged', why:'Demand rises on its own with no direct object — intransitive "surged" (mirror of "plummeted") fits seamlessly.' },
+      { s:'Quiet, sunlit libraries provide an atmosphere ___ to deep focus.', opts:['conducive','detrimental','negligible'], ans:'conducive', why:'"Conducive to + noun/gerund" means helpful for achieving a goal (direct mirror of "detrimental to").' },
+      { s:'Tax credits serve as a strong financial ___ to buy electric cars.', opts:['incentive','deterrent','disparity'], ans:'incentive', why:'An "incentive" encourages positive action; its direct antonym "deterrent" discourages unwanted action.' },
+      { s:'The city enacted ___ noise rules to protect residents at night.', opts:['stringent','lenient','sporadic'], ans:'stringent', why:'"Stringent" means strict and rigorously enforced (exact opposite of "lenient").' },
+      { s:'New digital invoicing tools help ___ administrative workflows.', opts:['streamline','complicate','perpetuate'], ans:'streamline', why:'"Streamline" is a transitive verb meaning to simplify processes for speed (mirror of "complicate").' }
+    ];
+
+    /* =====================================================================
+       3. MCQ PRACTICE BANK (35 RICH QUESTIONS ACROSS ALL 7 CATEGORIES)
+       ===================================================================== */
+    const MCQ_BANK = [
+      { cat:'Change & Policy', q:'Which sentence uses "deteriorate" with accurate IELTS Band-8 grammar?', opts:['Air quality deteriorated rapidly during the heatwave.','The heatwave deteriorated air quality rapidly.','Strict policies deteriorated the pollution.','Citizens deteriorated the environment.'], ans:0, exp:'"Deteriorate" is typically intransitive (no direct object). Pair it with "improve" when a condition changes on its own.' },
+      { cat:'Change & Policy', q:'Which verb is the exact transitive grammatical mirror of "ameliorate"?', opts:['exacerbate','deteriorate','stagnate','fluctuate'], ans:0, exp:'Both "ameliorate" and "exacerbate" take a direct object representing a negative situation (e.g., ameliorate/exacerbate poverty).' },
+      { cat:'Change & Policy', q:'Choose the best word: "Delaying infrastructure repairs will only ___ flooding next winter."', opts:['exacerbate','ameliorate','mitigate','alleviate'], ans:0, exp:'"Exacerbate" means to make a bad situation worse. The other three verbs mean to ease or improve it.' },
+      { cat:'Change & Policy', q:'"Targeted grants helped ___ the burden on displaced families." Which verb fits best?', opts:['ameliorate','deteriorate','escalate','aggravate'], ans:0, exp:'"Ameliorate" takes a direct object ("the burden") and means to make a difficult situation better.' },
+      { cat:'Change & Policy', q:'"Opening a ring road should help ___ city-centre traffic congestion."', opts:['alleviate','aggravate','escalate','surge'], ans:0, exp:'"Alleviate" means to ease or relieve congestion, pain, or hardship.' },
+      { cat:'Change & Policy', q:'Which verb means "to restrain or keep something harmful under control"?', opts:['curb','surge','escalate','stagnate'], ans:0, exp:'"Curb" (transitive) pairs with emissions, inflation, or spending to mean limiting harm.' },
+      { cat:'Change & Policy', q:'"Without continuous innovation, productivity tends to ___."', opts:['stagnate','ameliorate','curb','mitigate'], ans:0, exp:'"Stagnate" is intransitive and means to stop growing or developing.' },
+      { cat:'Change & Policy', q:'Which verb best describes prices rising and falling irregularly between two points?', opts:['fluctuate','reverse','diminish','surge'], ans:0, exp:'"Fluctuate" indicates irregular upward and downward movement.' },
+      { cat:'Change & Policy', q:'"Vaccination campaigns helped ___ the risk of severe outbreaks."', opts:['mitigate','aggravate','exacerbate','escalate'], ans:0, exp:'"Mitigate" means to lessen the severity or risk of something negative.' },
+      { cat:'Change & Policy', q:'"Global demand for heat pumps ___ dramatically last autumn."', opts:['surged','mitigated','curbed','diminished'], ans:0, exp:'"Surged" (intransitive) means rose sharply and suddenly.' },
+      { cat:'Argumentation', q:'"Academic essays must ___ every major claim with credible data."', opts:['substantiate','obfuscate','perpetuate','diminish'], ans:0, exp:'"Substantiate" means to back up a claim with concrete evidence.' },
+      { cat:'Argumentation', q:'Which verb means "to prove convincingly that a claim is false"?', opts:['refute','corroborate','acknowledge','bolster'], ans:0, exp:'"Refute" requires evidence showing an argument is wrong.' },
+      { cat:'Argumentation', q:'"Biased algorithms can unintentionally ___ existing inequalities."', opts:['perpetuate','dispel','alleviate','curb'], ans:0, exp:'"Perpetuate" means to cause something undesirable to continue indefinitely.' },
+      { cat:'Argumentation', q:'"Public outreach campaigns help ___ myths about renewable energy."', opts:['dispel','substantiate','entail','exemplify'], ans:0, exp:'"Dispel" means to make doubts, myths, or fears disappear.' },
+      { cat:'Argumentation', q:'"Recent floods ___ the urgent need for resilient urban planning."', opts:['underscore','refute','concede','diminish'], ans:0, exp:'"Underscore" is a formal Band-8 verb meaning to emphasize strongly.' },
+      { cat:'Society & Economy', q:'What is the exact opposite of "affluent"?', opts:['impoverished','ubiquitous','resilient','viable'], ans:0, exp:'"Affluent" (wealthy) directly contrasts with "impoverished" (poor).' },
+      { cat:'Society & Economy', q:'"Tax rebates create a strong financial ___ to install rooftop solar panels."', opts:['incentive','deterrent','disparity','urbanization'], ans:0, exp:'An "incentive" encourages desired behaviour; a "deterrent" discourages it.' },
+      { cat:'Society & Economy', q:'"Policymakers aim to reduce income ___ between urban and rural areas."', opts:['disparity','consensus','proficiency','resilience'], ans:0, exp:'"Disparity" means a noticeable, often unfair gap or inequality.' },
+      { cat:'Society & Economy', q:'Which adjective means "present or found everywhere"?', opts:['ubiquitous','obsolete','sporadic','dubious'], ans:0, exp:'"Ubiquitous" describes things found everywhere, such as smartphones.' },
+      { cat:'Society & Economy', q:'"Overfishing continues to ___ coastal fish stocks worldwide."', opts:['deplete','bolster','substantiate','ameliorate'], ans:0, exp:'"Deplete" means to drain or severely reduce a natural resource.' },
+      { cat:'Education & Tech', q:'Which preposition correctly follows "conducive"?', opts:['to','for','with','of'], ans:0, exp:'Always write "conducive to + noun/gerund" (e.g., conducive to learning).' },
+      { cat:'Education & Tech', q:'"Patient safety must remain ___ when adopting AI diagnostics."', opts:['paramount','negligible','sporadic','transient'], ans:0, exp:'"Paramount" means of supreme priority, mirroring "negligible".' },
+      { cat:'Education & Tech', q:'"Excessive late-night screen use is ___ to sleep quality."', opts:['detrimental','conducive','viable','innate'], ans:0, exp:'"Detrimental to" means harmful to something.' },
+      { cat:'Education & Tech', q:'"Cloud software helps ___ hospital scheduling workflows."', opts:['streamline','obfuscate','stagnate','deplete'], ans:0, exp:'"Streamline" means to simplify processes for speed and efficiency.' },
+      { cat:'Education & Tech', q:'"Artificial intelligence is developing at an ___ pace."', opts:['unprecedented','obsolete','lenient','innate'], ans:0, exp:'"Unprecedented" means never seen or done before in history.' },
+      { cat:'Nuanced Adjectives', q:'Which pair distinguishes short-term severe vs. long-lasting recurring problems?', opts:['acute vs. chronic','innate vs. inherent','plausible vs. salient','tangible vs. prevalent'], ans:0, exp:'"Acute" describes sharp/urgent short-term issues; "chronic" describes long-term recurring ones.' },
+      { cat:'Nuanced Adjectives', q:'"Traffic congestion is a ___ challenge for expanding megacities."', opts:['perennial','transient','sporadic','negligible'], ans:0, exp:'"Perennial" means recurring continuously year after year.' },
+      { cat:'Nuanced Adjectives', q:'"Environmental fines were criticised for being overly ___."', opts:['lenient','stringent','salient','tangible'], ans:0, exp:'"Lenient" means too mild/permissive — opposite of "stringent".' },
+      { cat:'Nuanced Adjectives', q:'"Voters expect ___ improvements in public transport reliability."', opts:['tangible','intangible','dubious','inherent'], ans:0, exp:'"Tangible" means concrete, visible, and measurable.' },
+      { cat:'Collocations', q:'"Social media is ___: it connects people yet fuels misinformation."', opts:['a double-edged sword','a far cry from','food for thought','widespread consensus'], ans:0, exp:'"A double-edged sword" highlights simultaneous pros and cons.' },
+      { cat:'Collocations', q:'"Vocational courses help ___ between university theory and job demands."', opts:['bridge the gap','stem the tide','bear the brunt','play devil\'s advocate'], ans:0, exp:'"Bridge the gap between X and Y" means to connect or reduce a divide.' },
+      { cat:'Collocations', q:'"Low-income families often ___ of rising energy prices."', opts:['bear the brunt','strike a balance','pave the way','stand the test of time'], ans:0, exp:'"Bear the brunt of" means to suffer the worst impact of a crisis.' },
+      { cat:'Speaking Expressions', q:'Which idiom means "answering spontaneously without checking notes"?', opts:['off the top of my head','by and large','a far cry from','out of the blue'], ans:0, exp:'"Off the top of my head" is natural for IELTS Speaking Part 1 estimates.' },
+      { cat:'Speaking Expressions', q:'"An old classmate texted me completely ___ last weekend."', opts:['out of the blue','give or take','eye to eye','in the long run'], ans:0, exp:'"Out of the blue" means suddenly and completely unexpectedly.' },
+      { cat:'Speaking Expressions', q:'"Just to ___, wouldn’t longer school days exhaust students?"', opts:['play devil\'s advocate','stand the test of time','keep abreast of','broaden my horizons'], ans:0, exp:'"Play devil\'s advocate" introduces a counterargument to spark discussion.' }
+    ];
+
+    /* =====================================================================
+       4. 11 THEMED GAP-FILL SETS COVERING ALL 103 ITEMS (ZERO OMISSIONS)
+       ===================================================================== */
+    const GAP_SETS = [
+      { id:'g1', title:'Set 1: Change, Decline & Policy Impact (Featured)', ids:[1,2,3,4,5,6,7,8,9,10], sentences:{
+        1:'Urban air quality ___ rapidly after the factories reopened.',
+        2:'Strict emission limits ___ the urban pollution significantly.',
+        3:'Delaying grid upgrades will only ___ summer power shortages.',
+        4:'Seawalls help ___ the risk of coastal storm surges.',
+        5:'Opening a bypass should ___ rush-hour traffic congestion.',
+        6:'Ignoring warning signs will only ___ the housing crisis.',
+        7:'Higher fuel taxes aim to ___ unnecessary car journeys.',
+        8:'Without innovation, domestic productivity tends to ___.',
+        9:'Construction costs began to ___ due to supply delays.',
+        10:'Public trust in tabloids has ___ over the past decade.'
+      }},
+      { id:'g2', title:'Set 2: Change & Argumentation I', ids:[11,12,13,14,15,16,17,18,19,20], sentences:{
+        11:'Online orders ___ dramatically during the winter sale.',
+        12:'Global oil prices ___ widely across the year.',
+        13:'Reforestation can help ___ decades of forest loss.',
+        14:'Essays must ___ every claim with solid data.',
+        15:'Misinformation can ___ public trust in institutions.',
+        16:'Tourism grants helped ___ the local economy.',
+        17:'Satellite imagery ___ the warnings about ice melt.',
+        18:'Survey data was used to ___ the popular myth.',
+        19:'Most experts ___ that early education yields lasting gains.',
+        20:'Even critics ___ that the new metro reduced traffic.'
+      }},
+      { id:'g3', title:'Set 3: Argumentation II & Analysis', ids:[21,22,23,24,25,26,27,28,29], sentences:{
+        21:'Regulators closely ___ the merger before approval.',
+        22:'Outreach programs help ___ myths about vaccines.',
+        23:'Biased systems can ___ existing inequalities.',
+        24:'Ageing populations ___ major pension reforms.',
+        25:'Rising youth anxiety ___ urgent investment in support.',
+        26:'Transitioning to green steel will ___ high upfront costs.',
+        27:'Recent floods ___ the need for resilient cities.',
+        28:'Singapore’s housing policy ___ long-term planning.',
+        29:'Even in ___ nations, housing remains costly.'
+      }},
+      { id:'g4', title:'Set 4: Society & Economy I', ids:[30,31,32,33,34,35,36,37,38], sentences:{
+        30:'Microfinance empowers families in ___ rural areas.',
+        31:'Policy must narrow income ___ between regions.',
+        32:'Progressive taxes foster a more ___ distribution of wealth.',
+        33:'Smartphones are now ___ in lecture halls.',
+        34:'Overfishing continues to ___ coastal fish stocks.',
+        35:'Solar power is a fast-growing ___ energy source.',
+        36:'Long-term growth relies on ___ agriculture.',
+        37:'Rapid ___ raises demand for clean water and transit.',
+        38:'Ageing nations face major ___ shifts.'
+      }},
+      { id:'g5', title:'Set 5: Society, Economy & Policy II', ids:[39,40,41,42,43,44,45,46,47], sentences:{
+        39:'Tax rebates offer an ___ to install solar panels.',
+        40:'Steep fines act as a ___ to reckless driving.',
+        41:'Electric buses are an economically ___ option.',
+        42:'Cloud backups made floppy disks completely ___.',
+        43:'Diverse exports make economies more ___ to shocks.',
+        44:'Sound ___ training improves lecture engagement.',
+        45:'Speaking daily builds strong language ___.',
+        46:'Universities foster ___ thinkers and researchers.',
+        47:'Coding is a highly ___ skill across industries.'
+      }},
+      { id:'g6', title:'Set 6: Education, Tech & Impact', ids:[48,49,50,51,52,53,54,55,56], sentences:{
+        48:'Leaders took a ___ approach to balancing the budget.',
+        49:'Quiet libraries are ___ to deep concentration.',
+        50:'Late-night screen use is ___ to sleep quality.',
+        51:'Teachers play a ___ role in nurturing curiosity.',
+        52:'Patient privacy remains ___ in digital health.',
+        53:'The change had a ___ effect on overall costs.',
+        54:'Digital literacy is ___ in modern careers.',
+        55:'AI is advancing at an ___ pace.',
+        56:'Cloud tools help ___ hospital scheduling.'
+      }},
+      { id:'g7', title:'Set 7: Tech & Nuanced Adjectives I', ids:[57,58,59,60,61,62,63,64,65], sentences:{
+        57:'Free online courses have ___ rapidly worldwide.',
+        58:'Dense jargon can ___ simple policy advice.',
+        59:'Viral social-media trends are usually ___.',
+        60:'Traffic congestion is a ___ challenge for cities.',
+        61:'Children possess an ___ curiosity about nature.',
+        62:'Risk is ___ in relying on one energy supplier.',
+        63:'Rural clinics face an ___ shortage of nurses.',
+        64:'Sedentary routines fuel rising ___ illnesses.',
+        65:'Green investments yield ___ job growth.'
+      }},
+      { id:'g8', title:'Set 8: Nuanced Adjectives II', ids:[66,67,68,69,70,71,72,73,74], sentences:{
+        66:'Social trust is a valuable ___ asset.',
+        67:'Hybrid working is now ___ in knowledge sectors.',
+        68:'Maintenance delays were ___ throughout the week.',
+        69:'Factories must obey ___ air-quality rules.',
+        70:'Critics called the pollution fines overly ___.',
+        71:'Analysts offered a ___ reason for lower exports.',
+        72:'Be cautious of ___ health claims online.',
+        73:'Summaries highlight the most ___ policy risks.',
+        74:'Social media is ___: helpful yet polarizing.'
+      }},
+      { id:'g9', title:'Set 9: High-Band Collocations I', ids:[75,76,77,78,79,80,81,82,83], sentences:{
+        75:'Leaders must ___ between growth and conservation.',
+        76:'Vocational courses ___ between theory and jobs.',
+        77:'Digital literacy helps ___ of online scams.',
+        78:'Mentors ___ on a student’s confidence.',
+        79:'Clean aviation continues to ___ to engineers.',
+        80:'Health campaigns take years to ___.',
+        81:'Low-income families often ___ of rising prices.',
+        82:'Fast rail can ___ short-haul flights ___.',
+        83:'Public safety must ___ over speed.'
+      }},
+      { id:'g10', title:'Set 10: Collocations II & Speaking', ids:[84,85,86,87,88,89,90,91,92], sentences:{
+        84:'Battery breakthroughs ___ for affordable EVs.',
+        85:'Subsidies rarely ___ of unemployment.',
+        86:'Scientists presented ___ linking smog to illness.',
+        87:'There is ___ that clean grids are essential.',
+        88:'Modern towers stand in ___ to old stone homes.',
+        89:'___, I found the sequel far too slow.',
+        90:'___, the street will be pedestrianized soon.',
+        91:'___ that regular sleep boosts focus.',
+        92:'___, local buses are clean and punctual.'
+      }},
+      { id:'g11', title:'Set 11: Speaking Expressions Mastery', ids:[93,94,95,96,97,98,99,100,101,102,103], sentences:{
+        93:'___, I’d say there are fifteen cafés nearby.',
+        94:'The cycle takes forty minutes, ___ five.',
+        95:'That documentary offered plenty of ___.',
+        96:'Modern phones are ___ the bulky 1990s models.',
+        97:'___, missing one bus is trivial.',
+        98:'We don’t always ___ on movie tastes.',
+        99:'An old friend texted me ___ last night.',
+        100:'Podcasts help me ___ global shifts.',
+        101:'Travelling solo helped ___.',
+        102:'Classic novels easily ___.',
+        103:'Just to ___, wouldn’t longer days tire kids?'
+      }}
+    ];
+
+    /* =====================================================================
+       5. STATE & SAFE LOCALSTORAGE (ieltsBand8Lexicon_v2)
+       ===================================================================== */
+    const STORAGE_KEY = 'ieltsBand8Lexicon_v2';
+    const CATEGORIES = ['All', 'New (+3)', 'Change & Policy', 'Argumentation', 'Society & Economy', 'Education & Tech', 'Nuanced Adjectives', 'Collocations', 'Speaking Expressions'];
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const p = JSON.parse(raw);
+          return {
+            darkMode: !!p.darkMode,
+            masteredIds: Array.isArray(p.masteredIds) ? p.masteredIds : [],
+            bookmarkedIds: Array.isArray(p.bookmarkedIds) ? p.bookmarkedIds : [],
+            completedAntonymRounds: Array.isArray(p.completedAntonymRounds) ? p.completedAntonymRounds : [],
+            gapScores: p.gapScores && typeof p.gapScores === 'object' ? p.gapScores : {},
+            quizScores: p.quizScores && typeof p.quizScores === 'object' ? p.quizScores : {}
+          };
+        }
+      } catch (e) {}
+      return { darkMode:false, masteredIds:[], bookmarkedIds:[], completedAntonymRounds:[], gapScores:{}, quizScores:{} };
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+    }
+
+    const appState = loadState();
+    let currentTab = 'flashcards';
+    let fcCategory = 'All';
+    let fcViewMode = 'grid';
+    let fcFiltered = [...LEXICON];
+    let deckIndex = 0;
+    let deckFlipped = false;
+
+    // Antonym Pairing state
+    let antSubMode = 'match';
+    let antRoundIdx = 0;
+    let antShowHints = true;
+    let antRevealAnswers = false;
+    let antColBOrder = [];
+    let antSelectedA = null;
+    let antSelectedB = null;
+    let antLinks = {}; // { [aTerm]: bTerm }
+    let antGraded = false;
+    let antMatched = [];
+    let antAttempts = 0;
+    let antCorrect = 0;
+    let antStreak = 0;
+    let mirrorIdx = 0;
+    let mirrorScore = 0;
+    let mirrorAnswered = false;
+    let mirrorRevealed = new Set();
+    let mirrorShowAll = false;
+    const PAIR_PALETTES = [
+      'bg-indigo-600 text-white',
+      'bg-teal-600 text-white',
+      'bg-violet-600 text-white',
+      'bg-rose-600 text-white',
+      'bg-amber-600 text-white'
+    ];
+    const REVEAL_LETTERS = ['A','B','C','D','E'];
+    // Timed Test state
+    let testQs = [];
+    let testCur = 0;
+    let testAns = {};
+    let testFlags = new Set();
+    let testSecLeft = 3600;
+    let testTimerId = null;
+    let testPaused = false;
+    let testDone = false;
+
+    /* =====================================================================
+       6. UTILITIES & SPEECH API (en-GB preferred)
+       ===================================================================== */
+    function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function formatBold(s) { return esc(s).replace(/\*\*(.*?)\*\*/g, '<strong class="text-indigo-700 dark:text-indigo-300 font-bold">$1</strong>'); }
+    function shuffle(arr) { const a=[...arr]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+    function mmss(s) { const m=Math.floor(Math.max(0,s)/60), r=Math.max(0,s)%60; return `${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}`; }
+
+    function speakText(text, ev) {
+      if (ev) ev.stopPropagation();
+      try {
+        if (!('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-GB';
+        const voices = window.speechSynthesis.getVoices();
+        const gb = voices.find(v => v.lang && v.lang.toLowerCase().includes('en-gb'));
+        if (gb) u.voice = gb;
+        u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    function posBadgeClass(pos) {
+      if (pos.includes('intransitive')) return 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-900/40 dark:text-amber-200 dark:border-amber-800';
+      if (pos.includes('transitive')) return 'bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-900/40 dark:text-indigo-200 dark:border-indigo-800';
+      return 'bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700';
+    }
+
+    function updateHeaderStats() {
+      document.getElementById('headerMasteredCount').textContent = `${appState.masteredIds.length}/103`;
+    }
+
+    /* =====================================================================
+       7. DARK MODE & NAVIGATION
+       ===================================================================== */
+    function applyTheme() { document.documentElement.classList.toggle('dark', appState.darkMode); }
+    document.getElementById('darkModeToggle').addEventListener('click', () => {
+      appState.darkMode = !appState.darkMode; applyTheme(); saveState();
+    });
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.view-section').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`view-${tab}`).classList.remove('hidden');
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = `nav-tab-btn shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
+          active ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+        }`;
+      });
+      window.scrollTo({ top:0, behavior:'smooth' });
+    }
+    document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+
+    /* =====================================================================
+       8. SECTION 1: FLASHCARDS LOGIC
+       ===================================================================== */
+    function renderCategoryChips() {
+      const wrap = document.getElementById('fcCategoryChips');
+      wrap.innerHTML = CATEGORIES.map(c => {
+        const active = fcCategory === c;
+        const isNewChip = c === 'New (+3)';
+        return `<button type="button" data-cat="${esc(c)}" class="shrink-0 min-h-[34px] px-3 rounded-full text-xs font-bold border transition ${
+          active
+            ? (isNewChip ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-indigo-600 text-white border-indigo-600')
+            : (isNewChip ? 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-indigo-400')
+        }">${esc(c)}</button>`;
+      }).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        fcCategory = b.dataset.cat; renderCategoryChips(); applyFcFilters();
+      }));
+    }
+
+    function applyFcFilters() {
+      const q = document.getElementById('fcSearch').value.trim().toLowerCase();
+      const status = document.getElementById('fcStatusFilter').value;
+      fcFiltered = LEXICON.filter(item => {
+        if (fcCategory === 'New (+3)' && !item.isNew) return false;
+        if (fcCategory !== 'All' && fcCategory !== 'New (+3)' && item.category !== fcCategory) return false;
+        const m = appState.masteredIds.includes(item.id);
+        const bm = appState.bookmarkedIds.includes(item.id);
+        if (status === 'Mastered' && !m) return false;
+        if (status === 'Bookmarked' && !bm) return false;
+        if (status === 'Needs Review' && m) return false;
+        if (q) {
+          const hay = `${item.term} ${item.ipa} ${item.explanation} ${item.directAntonym} ${item.collocations.join(' ')} ${item.category}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      document.getElementById('fcCountLabel').textContent = `Showing ${fcFiltered.length} of ${LEXICON.length}`;
+      document.getElementById('fcResetBtn').classList.toggle('hidden', !q && fcCategory === 'All' && status === 'All');
+      deckIndex = 0; deckFlipped = false;
+      renderFlashcards();
+    }
+
+    function buildCardHtml(item, isDeck, flipped) {
+      const mastered = appState.masteredIds.includes(item.id);
+      const bookmarked = appState.bookmarkedIds.includes(item.id);
+      const minH = isDeck ? 'min-h-[420px]' : 'min-h-[340px]';
+      return `
+        <div class="perspective-1000 w-full cursor-pointer select-none" data-cid="${item.id}">
+          <div class="card-inner preserve-3d relative w-full ${minH} ${flipped ? 'is-flipped' : ''}">
+            <!-- FRONT -->
+            <div class="backface-hidden absolute inset-0 rounded-2xl bg-white dark:bg-slate-900 border ${mastered ? 'border-emerald-300 dark:border-emerald-700' : 'border-slate-200 dark:border-slate-800'} p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-[11px] font-bold text-slate-400">#${item.id}</span>
+                  ${item.isNew ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-emerald-500 text-white">NEW</span>' : ''}
+                  <span class="px-2 py-0.5 rounded-full text-[11px] font-bold border ${posBadgeClass(item.pos)}">${esc(item.pos.replace('(','· ').replace(')',''))}</span>
+                </div>
+                <div class="flex items-center gap-1 shrink-0">
+                  <button type="button" onclick="toggleBookmark(${item.id}, event)" aria-label="Bookmark" class="w-8 h-8 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center text-sm ${bookmarked ? 'text-amber-500' : 'text-slate-300 dark:text-slate-600'}">★</button>
+                  <button type="button" onclick="speakText('${esc(item.term)}', event)" aria-label="Listen" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 text-indigo-600 dark:text-indigo-300 flex items-center justify-center text-xs">🔊</button>
+                </div>
+              </div>
+
+              <div class="text-center my-auto py-3">
+                <h3 class="${isDeck ? 'text-3xl sm:text-4xl' : 'text-2xl'} font-extrabold text-slate-900 dark:text-white tracking-tight">${esc(item.term)}</h3>
+                <div class="mt-1.5 text-xs font-mono text-slate-400">${esc(item.ipa)}</div>
+                <div class="mt-3 flex items-center justify-center gap-1.5 flex-wrap">
+                  <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${esc(item.category)}</span>
+                  <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300">${esc(item.contextTag)}</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2.5 border-t border-slate-100 dark:border-slate-800">
+                <span class="text-[11px] text-slate-400">Tap card to flip</span>
+                <button type="button" onclick="toggleMastered(${item.id}, event)" class="text-[11px] font-bold px-2.5 py-1 rounded-lg transition ${mastered ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-emerald-50 hover:text-emerald-700'}">
+                  ${mastered ? 'Mastered ✓' : 'Mark Mastered'}
+                </button>
+              </div>
+            </div>
+
+            <!-- BACK -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-indigo-200 dark:border-indigo-700 p-4 sm:p-5 shadow-md flex flex-col justify-between overflow-y-auto">
+              <div class="space-y-2 text-left">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-extrabold text-sm sm:text-base text-indigo-700 dark:text-indigo-300">${esc(item.term)}</span>
+                  <span class="text-[11px] font-mono text-slate-400">${esc(item.ipa)}</span>
+                </div>
+                <p class="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 leading-snug">${esc(item.explanation)}</p>
+                <div class="p-2 rounded-lg bg-amber-50/80 dark:bg-amber-900/25 border border-amber-200 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-100">
+                  <strong>Grammar:</strong> ${esc(item.grammarNote)}
+                </div>
+                <div class="text-[11px] flex flex-wrap items-center gap-1.5">
+                  <span class="font-bold text-slate-500">Mirror Antonym:</span>
+                  <span class="px-2 py-0.5 rounded-full bg-rose-50 dark:bg-rose-900/40 text-rose-700 dark:text-rose-200 border border-rose-200 dark:border-rose-800 font-bold">${esc(item.directAntonym)}</span>
+                </div>
+                ${item.antonymNote ? `<p class="text-[10.5px] italic text-slate-500 dark:text-slate-400">${esc(item.antonymNote)}</p>` : ''}
+                <div class="flex flex-wrap gap-1 pt-0.5">
+                  ${item.collocations.map(co => `<span class="text-[10.5px] px-2 py-0.5 rounded bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-medium">${esc(co)}</span>`).join('')}
+                </div>
+                <div class="space-y-1.5 pt-1">
+                  ${item.examples.map(ex => `<p class="text-[11px] leading-relaxed bg-white dark:bg-slate-900 px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700">${formatBold(ex)}</p>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function bindFlips(root) {
+      root.querySelectorAll('[data-cid]').forEach(el => {
+        el.addEventListener('click', () => {
+          const inner = el.querySelector('.card-inner');
+          inner.classList.toggle('is-flipped');
+          if (fcViewMode === 'deck') deckFlipped = inner.classList.contains('is-flipped');
+        });
+      });
+    }
+
+    function renderFlashcards() {
+      const gb = document.getElementById('btnViewGrid'), db = document.getElementById('btnViewDeck');
+      gb.className = `px-3 py-1.5 rounded-lg text-xs font-bold transition ${fcViewMode==='grid'?'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm':'text-slate-500'}`;
+      db.className = `px-3 py-1.5 rounded-lg text-xs font-bold transition ${fcViewMode==='deck'?'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm':'text-slate-500'}`;
+
+      const grid = document.getElementById('fcGrid'), deck = document.getElementById('fcDeck'), empty = document.getElementById('fcEmpty');
+      if (!fcFiltered.length) { grid.classList.add('hidden'); deck.classList.add('hidden'); empty.classList.remove('hidden'); return; }
+      empty.classList.add('hidden');
+      if (fcViewMode === 'grid') {
+        grid.classList.remove('hidden'); deck.classList.add('hidden');
+        grid.innerHTML = fcFiltered.map(i => buildCardHtml(i, false, false)).join('');
+        bindFlips(grid);
+      } else {
+        grid.classList.add('hidden'); deck.classList.remove('hidden');
+        renderDeck();
+      }
+    }
+
+    function renderDeck() {
+      if (!fcFiltered.length) return;
+      deckIndex = (deckIndex + fcFiltered.length) % fcFiltered.length;
+      const item = fcFiltered[deckIndex];
+      document.getElementById('deckCounter').textContent = `Card ${deckIndex+1} of ${fcFiltered.length}`;
+      document.getElementById('deckProgressBar').style.width = `${((deckIndex+1)/fcFiltered.length)*100}%`;
+      const slot = document.getElementById('deckCardSlot');
+      slot.innerHTML = buildCardHtml(item, true, deckFlipped);
+      bindFlips(slot);
+    }
+
+    function toggleMastered(id, ev) {
+      if (ev) ev.stopPropagation();
+      const idx = appState.masteredIds.indexOf(id);
+      if (idx >= 0) appState.masteredIds.splice(idx, 1); else appState.masteredIds.push(id);
+      saveState(); updateHeaderStats();
+      if (fcViewMode === 'deck') renderDeck(); else applyFcFilters();
+    }
+    function toggleBookmark(id, ev) {
+      if (ev) ev.stopPropagation();
+      const idx = appState.bookmarkedIds.indexOf(id);
+      if (idx >= 0) appState.bookmarkedIds.splice(idx, 1); else appState.bookmarkedIds.push(id);
+      saveState();
+      if (fcViewMode === 'deck') renderDeck(); else applyFcFilters();
+    }
+
+    document.getElementById('fcSearch').addEventListener('input', applyFcFilters);
+    document.getElementById('fcStatusFilter').addEventListener('change', applyFcFilters);
+    document.getElementById('fcResetBtn').addEventListener('click', () => {
+      document.getElementById('fcSearch').value=''; document.getElementById('fcStatusFilter').value='All'; fcCategory='All'; renderCategoryChips(); applyFcFilters();
+    });
+    document.getElementById('btnViewGrid').addEventListener('click', () => { fcViewMode='grid'; renderFlashcards(); });
+    document.getElementById('btnViewDeck').addEventListener('click', () => { fcViewMode='deck'; deckFlipped=false; renderFlashcards(); });
+    document.getElementById('deckPrev').addEventListener('click', () => { deckIndex--; deckFlipped=false; renderDeck(); });
+    document.getElementById('deckNext').addEventListener('click', () => { deckIndex++; deckFlipped=false; renderDeck(); });
+    document.getElementById('deckShuffle').addEventListener('click', () => { fcFiltered=shuffle(fcFiltered); deckIndex=0; deckFlipped=false; renderDeck(); });
+
+    document.addEventListener('keydown', e => {
+      if (currentTab !== 'flashcards' || fcViewMode !== 'deck') return;
+      if (['INPUT','SELECT','TEXTAREA'].includes(document.activeElement?.tagName)) return;
+      if (e.key === 'ArrowRight') { deckIndex++; deckFlipped=false; renderDeck(); }
+      else if (e.key === 'ArrowLeft') { deckIndex--; deckFlipped=false; renderDeck(); }
+      else if (e.key === ' ') { e.preventDefault(); const inner=document.querySelector('#deckCardSlot .card-inner'); if(inner){inner.classList.toggle('is-flipped'); deckFlipped=inner.classList.contains('is-flipped');} }
+      else if (e.key.toLowerCase() === 'm' && fcFiltered[deckIndex]) toggleMastered(fcFiltered[deckIndex].id);
+    });
+
+    /* =====================================================================
+       9. SECTION 2: ANTONYM PAIRING & MIRROR CHECK
+       ===================================================================== */
+    function switchAntSubMode(mode) {
+      antSubMode = mode;
+      document.getElementById('antPairMatchView').classList.toggle('hidden', mode !== 'match');
+      document.getElementById('antMirrorCheckView').classList.toggle('hidden', mode !== 'mirror');
+      document.getElementById('subTabPairMatch').className = `px-3.5 py-2 rounded-lg text-xs font-bold transition ${mode==='match'?'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm':'text-slate-500'}`;
+      document.getElementById('subTabMirrorCheck').className = `px-3.5 py-2 rounded-lg text-xs font-bold transition ${mode==='mirror'?'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm':'text-slate-500'}`;
+      if (mode === 'mirror') renderMirrorQuestion();
+    }
+    document.getElementById('subTabPairMatch').addEventListener('click', () => switchAntSubMode('match'));
+    document.getElementById('subTabMirrorCheck').addEventListener('click', () => switchAntSubMode('mirror'));
+
+    function renderAntRoundPills() {
+      const wrap = document.getElementById('antRoundPills');
+      wrap.innerHTML = ANTONYM_ROUNDS.map((r, i) => {
+        const done = appState.completedAntonymRounds.includes(r.id);
+        const active = i === antRoundIdx;
+        return `<button type="button" data-ridx="${i}" class="shrink-0 min-h-[38px] px-3.5 rounded-full text-xs font-bold border transition flex items-center gap-1.5 ${
+          active ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
+        }">${done ? '✓ ' : ''}${esc(r.title)}</button>`;
+      }).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => loadAntRound(parseInt(b.dataset.ridx, 10))));
+    }
+
+    function loadAntRound(idx) {
+      antRoundIdx = idx;
+      const r = ANTONYM_ROUNDS[idx];
+      antColBOrder = shuffle(r.pairs.map(p => ({ b:p.b, bTag:p.bTag })));
+      antSelectedA = null; antSelectedB = null;
+      antLinks = {}; antGraded = false; antRevealAnswers = false;
+      antMatched = [];
+      antAttempts = 0; antCorrect = 0; antStreak = 0;
+      document.getElementById('btnAntRevealLabel').textContent = 'Reveal Answers';
+      document.getElementById('antAnswerKeyWrap').classList.add('hidden');
+      document.getElementById('antTrapBanner').classList.add('hidden');
+      document.getElementById('antFeedbackBanner').classList.add('hidden');
+      document.getElementById('antRoundComplete').classList.add('hidden');
+      document.getElementById('antBreakdownWrap').classList.add('hidden');
+      document.getElementById('antBreakdownList').innerHTML = '';
+      document.getElementById('antVerifiedPill').textContent = `Round Verified · ${r.pairs.length} Exact Pairs`;
+      renderAntRoundPills();
+      renderAntBoard();
+    }
+
+    function renderAntBoard() {
+      const r = ANTONYM_ROUNDS[antRoundIdx];
+      const linkedKeys = Object.keys(antLinks);
+      document.getElementById('antProgress').textContent = `${linkedKeys.length}/${r.pairs.length}`;
+      document.getElementById('antAttempts').textContent = antAttempts;
+      document.getElementById('antAccuracy').textContent = `${antAttempts ? Math.round((antCorrect/antAttempts)*100) : 100}%`;
+      document.getElementById('antStreak').textContent = antStreak;
+
+      const getLinkIndexForA = (a) => linkedKeys.indexOf(a);
+      const getAForB = (b) => linkedKeys.find(a => antLinks[a] === b) || null;
+
+      document.getElementById('antColA').innerHTML = r.pairs.map((p, i) => {
+        const lIdx = getLinkIndexForA(p.a);
+        const isLinked = lIdx >= 0;
+        const isRight = antGraded && isLinked && antLinks[p.a] === p.b;
+        const isWrong = antGraded && isLinked && antLinks[p.a] !== p.b;
+        const sel = antSelectedA === p.a;
+        const letter = REVEAL_LETTERS[i] || (i+1);
+
+        let cls = 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-indigo-400';
+        if (isRight) cls = 'bg-emerald-50 dark:bg-emerald-900/30 border-emerald-500 text-emerald-800 dark:text-emerald-200';
+        else if (isWrong) cls = 'bg-rose-50 dark:bg-rose-900/30 border-rose-500 text-rose-800 dark:text-rose-200';
+        else if (sel) cls = 'bg-indigo-50 dark:bg-indigo-900/40 border-indigo-600 text-indigo-800 dark:text-indigo-200 shadow-sm';
+        else if (isLinked) cls = 'bg-slate-50 dark:bg-slate-800 border-slate-400 dark:border-slate-500';
+
+        return `<button type="button" data-anta="${esc(p.a)}" class="w-full min-h-[56px] px-2.5 sm:px-4 py-2.5 rounded-xl border-2 text-left transition flex flex-col justify-center gap-0.5 ${cls}">
+          <div class="flex items-center justify-between gap-1.5 w-full">
+            <span class="text-xs sm:text-sm font-extrabold break-words">${esc(p.a)}${isRight?' ✓':isWrong?' ✗':''}</span>
+            <div class="flex items-center gap-1 shrink-0">
+              ${isLinked ? `<span class="inline-flex items-center justify-center w-5 h-5 rounded-full text-[10px] font-extrabold ${PAIR_PALETTES[lIdx % PAIR_PALETTES.length]}">${lIdx+1}</span>` : ''}
+              ${antRevealAnswers ? `<span class="inline-flex items-center justify-center w-5 h-5 rounded-md text-[10px] font-extrabold bg-amber-100 text-amber-800 border border-amber-300 dark:bg-amber-900/60 dark:text-amber-200">${letter}</span>` : ''}
+            </div>
+          </div>
+          ${antShowHints ? `<span class="text-[10px] font-semibold opacity-75">${esc(p.aTag)}</span>` : ''}
+        </button>`;
+      }).join('');
+
+      document.getElementById('antColB').innerHTML = antColBOrder.map(item => {
+        const ownerA = getAForB(item.b);
+        const lIdx = ownerA ? getLinkIndexForA(ownerA) : -1;
+        const isLinked = lIdx >= 0;
+        const exactIdx = r.pairs.findIndex(p => p.b === item.b);
+        const exactObj = exactIdx >= 0 ? r.pairs[exactIdx] : null;
+        const isRight = antGraded && isLinked && exactObj && ownerA === exactObj.a;
+        const isWrong = antGraded && isLinked && exactObj && ownerA !== exactObj.a;
+        const sel = antSelectedB === item.b;
+        const letter = REVEAL_LETTERS[exactIdx] || '';
+
+        let cls = 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-indigo-400';
+        if (isRight) cls = 'bg-emerald-50 dark:bg-emerald-900/30 border-emerald-500 text-emerald-800 dark:text-emerald-200';
+        else if (isWrong) cls = 'bg-rose-50 dark:bg-rose-900/30 border-rose-500 text-rose-800 dark:text-rose-200';
+        else if (sel) cls = 'bg-indigo-50 dark:bg-indigo-900/40 border-indigo-600 text-indigo-800 dark:text-indigo-200 shadow-sm';
+        else if (isLinked) cls = 'bg-slate-50 dark:bg-slate-800 border-slate-400 dark:border-slate-500';
+
+        return `<button type="button" data-antb="${esc(item.b)}" class="w-full min-h-[56px] px-2.5 sm:px-4 py-2.5 rounded-xl border-2 text-left transition flex flex-col justify-center gap-0.5 ${cls}">
+          <div class="flex items-center justify-between gap-1.5 w-full">
+            <span class="text-xs sm:text-sm font-extrabold break-words">${esc(item.b)}${isRight?' ✓':isWrong?' ✗':''}</span>
+            <div class="flex items-center gap-1 shrink-0">
+              ${isLinked ? `<span class="inline-flex items-center justify-center w-5 h-5 rounded-full text-[10px] font-extrabold ${PAIR_PALETTES[lIdx % PAIR_PALETTES.length]}">${lIdx+1}</span>` : ''}
+              ${antRevealAnswers && letter ? `<span class="inline-flex items-center justify-center w-5 h-5 rounded-md text-[10px] font-extrabold bg-amber-100 text-amber-800 border border-amber-300 dark:bg-amber-900/60 dark:text-amber-200">${letter}</span>` : ''}
+            </div>
+          </div>
+          ${antShowHints ? `<span class="text-[10px] font-semibold opacity-75">${esc(item.bTag)}</span>` : ''}
+        </button>`;
+      }).join('');
+
+      document.querySelectorAll('[data-anta]').forEach(b => b.addEventListener('click', () => {
+        const a = b.dataset.anta;
+        if (antLinks[a]) { delete antLinks[a]; antGraded = false; antSelectedA = null; renderAntBoard(); return; }
+        antSelectedA = (antSelectedA === a) ? null : a;
+        tryLinkAntPair();
+      }));
+      document.querySelectorAll('[data-antb]').forEach(b => b.addEventListener('click', () => {
+        const bVal = b.dataset.antb;
+        const owner = Object.keys(antLinks).find(k => antLinks[k] === bVal);
+        if (owner) { delete antLinks[owner]; antGraded = false; antSelectedB = null; renderAntBoard(); return; }
+        antSelectedB = (antSelectedB === bVal) ? null : bVal;
+        tryLinkAntPair();
+      }));
+    }
+
+    function tryLinkAntPair() {
+      if (!antSelectedA || !antSelectedB) { renderAntBoard(); return; }
+      antLinks[antSelectedA] = antSelectedB;
+      antSelectedA = null; antSelectedB = null;
+      antGraded = false;
+      document.getElementById('antFeedbackBanner').classList.add('hidden');
+      renderAntBoard();
+    }
+
+    function checkAntRound() {
+      const r = ANTONYM_ROUNDS[antRoundIdx];
+      const linkedKeys = Object.keys(antLinks);
+      const trap = document.getElementById('antTrapBanner');
+      const fb = document.getElementById('antFeedbackBanner');
+      trap.classList.add('hidden'); fb.classList.add('hidden');
+
+      if (!linkedKeys.length) {
+        fb.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-center bg-amber-50 dark:bg-amber-900/30 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800';
+        fb.textContent = 'Link at least one pair from Column A and Column B before checking, or click Reveal Answers.';
+        fb.classList.remove('hidden');
+        return;
+      }
+
+      antGraded = true;
+      let rightCount = 0;
+      let caughtTrap = false;
+      antMatched = [];
+      const breakdown = document.getElementById('antBreakdownList');
+      breakdown.innerHTML = '';
+
+      r.pairs.forEach(p => {
+        const chosen = antLinks[p.a];
+        if (!chosen) return;
+        if (r.id === 'r1' && ((p.a === 'deteriorate' && chosen === 'exacerbate') || (p.a === 'ameliorate' && chosen === 'improve') || (p.a === 'deteriorate' && chosen === 'ameliorate'))) {
+          caughtTrap = true;
+        }
+        if (chosen === p.b) {
+          rightCount++;
+          antMatched.push(p.a);
+          breakdown.insertAdjacentHTML('beforeend', `
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800 shadow-sm text-xs space-y-1.5">
+              <div class="font-extrabold text-emerald-700 dark:text-emerald-300">${esc(p.a)} ↔ ${esc(p.b)} ✓</div>
+              <div class="text-slate-500 dark:text-slate-400 italic">${esc(p.role)}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-1">
+                <div class="p-2 rounded bg-slate-50 dark:bg-slate-800">${formatBold(p.exA)}</div>
+                <div class="p-2 rounded bg-slate-50 dark:bg-slate-800">${formatBold(p.exB)}</div>
+              </div>
+            </div>
+          `);
+        }
+      });
+
+      antAttempts += linkedKeys.length;
+      antCorrect += rightCount;
+      antStreak = (rightCount === r.pairs.length) ? antStreak + 1 : 0;
+
+      if (caughtTrap) trap.classList.remove('hidden');
+      document.getElementById('antBreakdownWrap').classList.toggle('hidden', rightCount === 0);
+
+      const unlinked = r.pairs.length - linkedKeys.length;
+      if (rightCount === r.pairs.length) {
+        fb.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-center bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-800';
+        fb.textContent = `Perfect! ${rightCount}/${r.pairs.length} exact mirror pairs correct!`;
+        if (!appState.completedAntonymRounds.includes(r.id)) {
+          appState.completedAntonymRounds.push(r.id); saveState(); renderAntRoundPills();
+        }
+        document.getElementById('antRoundCompleteSub').textContent = `Score: ${rightCount}/${r.pairs.length} exact pairs matched.`;
+        document.getElementById('antRoundComplete').classList.remove('hidden');
+      } else {
+        fb.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-center bg-rose-50 dark:bg-rose-900/30 text-rose-700 dark:text-rose-200 border border-rose-200 dark:border-rose-800';
+        fb.textContent = `${rightCount}/${r.pairs.length} correct.${unlinked ? ` (${unlinked} unlinked)` : ''} Click any red card to unlink and try again, or press Reveal Answers.`;
+        document.getElementById('antRoundComplete').classList.add('hidden');
+      }
+      fb.classList.remove('hidden');
+      renderAntBoard();
+    }
+
+    function toggleAntRevealAnswers() {
+      antRevealAnswers = !antRevealAnswers;
+      document.getElementById('btnAntRevealLabel').textContent = antRevealAnswers ? 'Hide Answers' : 'Reveal Answers';
+      const wrap = document.getElementById('antAnswerKeyWrap');
+      wrap.classList.toggle('hidden', !antRevealAnswers);
+      if (antRevealAnswers) {
+        const r = ANTONYM_ROUNDS[antRoundIdx];
+        document.getElementById('antAnswerKeyBody').innerHTML = `
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 dark:border-slate-700 text-slate-500">
+                <th class="py-2 pr-2">Key</th>
+                <th class="py-2 pr-2">Term</th>
+                <th class="py-2 pr-2">Exact Antonym</th>
+                <th class="py-2 pr-2">Grammar / Role</th>
+                <th class="py-2">Example</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+              ${r.pairs.map((p, i) => `
+                <tr>
+                  <td class="py-2 pr-2 font-extrabold text-amber-700 dark:text-amber-300">${REVEAL_LETTERS[i] || (i+1)}</td>
+                  <td class="py-2 pr-2 font-bold">${esc(p.a)}</td>
+                  <td class="py-2 pr-2 font-bold text-emerald-700 dark:text-emerald-300">${esc(p.b)}</td>
+                  <td class="py-2 pr-2 text-slate-500 dark:text-slate-400">${esc(p.aTag)} ↔ ${esc(p.bTag)}</td>
+                  <td class="py-2 text-slate-600 dark:text-slate-300">${formatBold(p.exA)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+          ${r.id === 'r1' ? `<p class="mt-3 p-2.5 rounded-lg bg-amber-50 dark:bg-amber-900/25 border border-amber-200 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-100"><strong>Note:</strong> Pair <em>deteriorate</em> ↔ <em>improve</em> (both intransitive) and <em>ameliorate</em> ↔ <em>exacerbate</em> (both transitive).</p>` : ''}
+        `;
+      }
+      renderAntBoard();
+    }
+
+    document.getElementById('btnAntGrammarHints').addEventListener('click', () => {
+      antShowHints = !antShowHints;
+      document.getElementById('btnAntGrammarHints').textContent = antShowHints ? 'Hide Grammar Hints' : 'Show Grammar Hints';
+      renderAntBoard();
+    });
+    document.getElementById('btnAntCheckRound').addEventListener('click', checkAntRound);
+    document.getElementById('btnAntReveal').addEventListener('click', toggleAntRevealAnswers);
+    document.getElementById('btnAntShuffle').addEventListener('click', () => {
+      antColBOrder = shuffle(antColBOrder); renderAntBoard();
+    });
+    document.getElementById('btnAntReset').addEventListener('click', () => loadAntRound(antRoundIdx));
+    document.getElementById('btnAntNextRound').addEventListener('click', () => loadAntRound((antRoundIdx+1)%ANTONYM_ROUNDS.length));
+
+    // Sub-mode B: Mirror Check
+    function renderMirrorQuestion() {
+      const q = MIRROR_CHECK_QS[mirrorIdx];
+      mirrorAnswered = false;
+      const isRev = mirrorRevealed.has(mirrorIdx);
+      document.getElementById('mirrorCounter').textContent = `Question ${mirrorIdx+1} of ${MIRROR_CHECK_QS.length}`;
+      document.getElementById('mirrorScore').textContent = mirrorScore;
+      document.getElementById('mirrorRevealedCount').textContent = mirrorRevealed.size;
+      document.getElementById('mirrorProgressBar').style.width = `${((mirrorIdx+1)/MIRROR_CHECK_QS.length)*100}%`;
+      document.getElementById('btnMirrorRevealQ').textContent = isRev ? '🙈 Hide Answer' : '👁 Reveal Answer';
+      document.getElementById('mirrorFeedbackSlot').classList.toggle('hidden', !isRev);
+      document.getElementById('btnMirrorNext').classList.add('hidden');
+
+      document.getElementById('mirrorQuestionSlot').innerHTML = `
+        <p class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-4">${esc(q.s).replace('___','<span class="border-b-2 border-indigo-600 px-6 mx-1"></span>')}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          ${shuffle(q.opts).map(o => {
+            const hi = isRev && o === q.ans;
+            return `<button type="button" data-mopt="${esc(o)}" class="mirror-opt min-h-[46px] px-4 rounded-xl border-2 ${hi ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-800 dark:text-emerald-200' : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:border-indigo-500'} text-sm font-bold transition">${esc(o)}${hi ? ' ✓' : ''}</button>`;
+          }).join('')}
+        </div>
+      `;
+
+      if (isRev) {
+        const fb = document.getElementById('mirrorFeedbackSlot');
+        fb.className = 'mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed bg-amber-50 dark:bg-amber-900/20 border-amber-200 dark:border-amber-800';
+        fb.innerHTML = `<div class="font-extrabold mb-1 text-amber-800 dark:text-amber-200">Answer Revealed: ${esc(q.ans)}</div><p>${esc(q.why)}</p>`;
+      }
+
+      document.querySelectorAll('.mirror-opt').forEach(b => b.addEventListener('click', () => {
+        if (mirrorAnswered) return; mirrorAnswered = true;
+        const ok = b.dataset.mopt === q.ans;
+        if (ok && !mirrorRevealed.has(mirrorIdx)) mirrorScore++;
+        document.getElementById('mirrorScore').textContent = mirrorScore;
+        document.querySelectorAll('.mirror-opt').forEach(btn => {
+          btn.disabled = true;
+          if (btn.dataset.mopt === q.ans) btn.className = 'min-h-[46px] px-4 rounded-xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-800 dark:text-emerald-200 text-sm font-bold';
+          else if (btn === b && !ok) btn.className = 'min-h-[46px] px-4 rounded-xl border-2 border-rose-500 bg-rose-50 dark:bg-rose-900/30 text-rose-800 dark:text-rose-200 text-sm font-bold';
+        });
+        const fb = document.getElementById('mirrorFeedbackSlot');
+        fb.className = `mt-5 p-4 rounded-xl border text-xs sm:text-sm leading-relaxed ${ok?'bg-emerald-50 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-800':'bg-rose-50 dark:bg-rose-900/20 border-rose-200 dark:border-rose-800'}`;
+        fb.innerHTML = `<div class="font-extrabold mb-1">${ok?'Correct!':'Incorrect — Answer: '+esc(q.ans)}</div><p>${esc(q.why)}</p>`;
+        fb.classList.remove('hidden');
+        const nextBtn = document.getElementById('btnMirrorNext');
+        nextBtn.textContent = mirrorIdx === MIRROR_CHECK_QS.length-1 ? 'Finish & Restart' : 'Next Question →';
+        nextBtn.classList.remove('hidden');
+      }));
+    }
+
+    document.getElementById('btnMirrorRevealQ').addEventListener('click', () => {
+      if (mirrorRevealed.has(mirrorIdx)) mirrorRevealed.delete(mirrorIdx);
+      else mirrorRevealed.add(mirrorIdx);
+      renderMirrorQuestion();
+    });
+
+    document.getElementById('btnMirrorRevealAll').addEventListener('click', () => {
+      mirrorShowAll = !mirrorShowAll;
+      const wrap = document.getElementById('mirrorAllKeyWrap');
+      document.getElementById('btnMirrorRevealAll').textContent = mirrorShowAll ? 'Hide All Answers' : 'Reveal All Answers';
+      wrap.classList.toggle('hidden', !mirrorShowAll);
+      if (mirrorShowAll) {
+        MIRROR_CHECK_QS.forEach((_, idx) => mirrorRevealed.add(idx));
+        document.getElementById('mirrorRevealedCount').textContent = mirrorRevealed.size;
+        document.getElementById('mirrorAllKeyList').innerHTML = MIRROR_CHECK_QS.map((q, i) => `
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs">
+            <div class="font-bold text-slate-900 dark:text-white">Q${i+1}: ${esc(q.s).replace('___', `<strong class="text-emerald-600 dark:text-emerald-400 underline">${esc(q.ans)}</strong>`)}</div>
+            <div class="text-slate-500 dark:text-slate-400 mt-1">${esc(q.why)}</div>
+          </div>
+        `).join('');
+      }
+      renderMirrorQuestion();
+    });
+
+    document.getElementById('btnMirrorNext').addEventListener('click', () => {
+      if (mirrorIdx < MIRROR_CHECK_QS.length-1) mirrorIdx++; else { mirrorIdx=0; mirrorScore=0; mirrorRevealed.clear(); }
+      renderMirrorQuestion();
+    });
+    document.getElementById('btnMirrorRestart').addEventListener('click', () => {
+      mirrorIdx=0; mirrorScore=0; mirrorRevealed.clear(); mirrorShowAll=false;
+      document.getElementById('mirrorAllKeyWrap').classList.add('hidden');
+      document.getElementById('btnMirrorRevealAll').textContent = 'Reveal All Answers';
+      renderMirrorQuestion();
+    });
+    document.getElementById('btnMirrorRestart').addEventListener('click', () => { mirrorIdx=0; mirrorScore=0; renderMirrorQuestion(); });
+
+    /* =====================================================================
+       10. SECTION 3: MCQ PRACTICE
+       ===================================================================== */
+    const MCQ_CATS = ['All Categories', 'Change & Policy', 'Argumentation', 'Society & Economy', 'Education & Tech', 'Nuanced Adjectives', 'Collocations', 'Speaking Expressions'];
+    function renderMcqFilters() {
+      const wrap = document.getElementById('mcqFilterPills');
+      wrap.innerHTML = MCQ_CATS.map(c => `<button type="button" data-mc="${esc(c)}" class="shrink-0 min-h-[34px] px-3 rounded-full text-xs font-bold border transition ${mcqFilter===c?'bg-indigo-600 text-white border-indigo-600':'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'}">${esc(c==='Change & Policy'?'Change & Policy (incl. New)':c)}</button>`).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        mcqFilter = b.dataset.mc; renderMcqFilters(); startMcqSet(false);
+      }));
+    }
+    function startMcqSet(doShuffle=true) {
+      const base = mcqFilter==='All Categories' ? MCQ_BANK : MCQ_BANK.filter(x => x.cat===mcqFilter);
+      mcqPool = doShuffle ? shuffle(base) : [...base];
+      mcqIdx=0; mcqScore=0; mcqTotal=0; mcqStreak=0;
+      renderMcq();
+    }
+    function renderMcq() {
+      const q = mcqPool[mcqIdx];
+      mcqAnswered = false;
+      document.getElementById('mcqScore').textContent = mcqScore;
+      document.getElementById('mcqTotal').textContent = mcqTotal;
+      document.getElementById('mcqStreak').textContent = mcqStreak;
+      document.getElementById('mcqIdxBadge').textContent = `Question ${mcqIdx+1} of ${mcqPool.length}`;
+      document.getElementById('mcqPrompt').textContent = q.q;
+      document.getElementById('mcqFeedback').classList.add('hidden');
+      document.getElementById('btnMcqNext').classList.add('hidden');
+
+      const opts = shuffle(q.opts.map((t, i) => ({ t, ok:i===q.ans })));
+      document.getElementById('mcqOptions').innerHTML = opts.map((o, i) => `
+        <button type="button" data-ok="${o.ok}" class="mcq-btn w-full min-h-[46px] text-left px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:border-indigo-500 text-sm font-medium transition flex items-start gap-3">
+          <span class="w-6 h-6 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65+i)}</span>
+          <span>${esc(o.t)}</span>
+        </button>
+      `).join('');
+
+      document.querySelectorAll('.mcq-btn').forEach(b => b.addEventListener('click', () => {
+        if (mcqAnswered) return; mcqAnswered=true; mcqTotal++;
+        const ok = b.dataset.ok === 'true';
+        if (ok) { mcqScore++; mcqStreak++; } else mcqStreak=0;
+        document.getElementById('mcqScore').textContent = mcqScore;
+        document.getElementById('mcqTotal').textContent = mcqTotal;
+        document.getElementById('mcqStreak').textContent = mcqStreak;
+        document.querySelectorAll('.mcq-btn').forEach(btn => {
+          btn.disabled = true;
+          if (btn.dataset.ok === 'true') btn.className = 'w-full min-h-[46px] text-left px-4 py-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-sm font-bold flex items-start gap-3';
+          else if (btn === b && !ok) btn.className = 'w-full min-h-[46px] text-left px-4 py-2.5 rounded-xl border-2 border-rose-500 bg-rose-50 dark:bg-rose-900/30 text-sm font-bold flex items-start gap-3';
+        });
+        const fb = document.getElementById('mcqFeedback');
+        fb.className = `mt-5 p-4 rounded-xl border text-xs sm:text-sm ${ok?'bg-emerald-50 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-800':'bg-rose-50 dark:bg-rose-900/20 border-rose-200 dark:border-rose-800'}`;
+        fb.innerHTML = `<div class="font-extrabold mb-1">${ok?'Correct!':'Incorrect'}</div><p>${esc(q.exp)}</p>`;
+        fb.classList.remove('hidden');
+        const nb = document.getElementById('btnMcqNext');
+        nb.textContent = mcqIdx===mcqPool.length-1 ? 'Restart Quiz' : 'Next Question →';
+        nb.classList.remove('hidden');
+      }));
+    }
+    document.getElementById('btnMcqNext').addEventListener('click', () => {
+      if (mcqIdx<mcqPool.length-1) { mcqIdx++; renderMcq(); } else startMcqSet(true);
+    });
+    document.getElementById('btnMcqShuffle').addEventListener('click', () => startMcqSet(true));
+    document.getElementById('btnMcqRestart').addEventListener('click', () => startMcqSet(false));
+
+    /* =====================================================================
+       11. SECTION 4: GAP-FILL (11 SETS, ALL 103 ITEMS)
+       ===================================================================== */
+    function renderGapPills() {
+      const wrap = document.getElementById('gapSetPills');
+      wrap.innerHTML = GAP_SETS.map((s, i) => {
+        const sc = appState.gapScores[s.id];
+        return `<button type="button" data-gi="${i}" class="shrink-0 min-h-[36px] px-3 rounded-full text-xs font-bold border transition ${i===gapIdx?'bg-indigo-600 text-white border-indigo-600':'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'}">Set ${i+1}${sc!==undefined?` (${sc}%)`:''}</button>`;
+      }).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => loadGapSet(parseInt(b.dataset.gi,10))));
+    }
+    function loadGapSet(idx) {
+      gapIdx = idx;
+      const s = GAP_SETS[idx];
+      renderGapPills();
+      document.getElementById('gapSetTitle').textContent = s.title;
+      document.getElementById('gapSetScoreBadge').textContent = appState.gapScores[s.id]!==undefined ? `Best: ${appState.gapScores[s.id]}%` : 'Not checked yet';
+      const items = s.ids.map(id => LEXICON.find(x => x.id===id));
+      const opts = shuffle(items.map(x => x.term));
+      document.getElementById('gapSentences').innerHTML = items.map((item, i) => {
+        const sel = `<select data-gid="${item.id}" class="cloze-select inline-block mx-1 my-1 min-h-[36px] rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 text-indigo-700 dark:text-indigo-200 text-xs sm:text-sm font-bold px-2.5 py-1"><option value="">— select —</option>${opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`;
+        return `<div class="py-3.5 text-sm leading-relaxed"><div class="flex gap-2"><span class="text-xs font-bold text-slate-400 mt-1">${i+1}.</span><div class="flex-1">${esc(s.sentences[item.id]).replace('___',sel)}</div></div><div id="gfb-${item.id}" class="hidden ml-5 mt-1.5 text-xs"></div></div>`;
+      }).join('');
+    }
+    document.getElementById('btnGapCheck').addEventListener('click', () => {
+      const s = GAP_SETS[gapIdx];
+      let c=0;
+      s.ids.forEach(id => {
+        const item = LEXICON.find(x => x.id===id);
+        const el = document.querySelector(`select[data-gid="${id}"]`);
+        const fb = document.getElementById(`gfb-${id}`);
+        const ok = el.value === item.term;
+        if (ok) c++;
+        el.classList.remove('border-emerald-500','border-rose-500','bg-emerald-50','bg-rose-50');
+        if (ok) {
+          el.classList.add('border-emerald-500','bg-emerald-50');
+          fb.className='ml-5 mt-1.5 text-xs font-bold text-emerald-600'; fb.textContent='Correct ✓';
+        } else {
+          el.classList.add('border-rose-500','bg-rose-50');
+          fb.className='ml-5 mt-1.5 text-xs text-rose-600'; fb.innerHTML=`<strong>${esc(item.term)}</strong> — ${esc(item.explanation)}`;
+        }
+      });
+      const pct = Math.round((c/s.ids.length)*100);
+      appState.gapScores[s.id] = Math.max(appState.gapScores[s.id]||0, pct);
+      saveState(); renderGapPills();
+      document.getElementById('gapSetScoreBadge').textContent = `Score: ${c}/${s.ids.length} (${pct}%)`;
+    });
+    document.getElementById('btnGapReset').addEventListener('click', () => loadGapSet(gapIdx));
+    document.getElementById('btnGapShow').addEventListener('click', () => {
+      const s = GAP_SETS[gapIdx];
+      s.ids.forEach(id => {
+        const item = LEXICON.find(x => x.id===id);
+        const el = document.querySelector(`select[data-gid="${id}"]`);
+        if (el) { el.value = item.term; el.classList.add('border-indigo-500'); }
+      });
+    });
+    document.getElementById('btnGapNextSet').addEventListener('click', () => loadGapSet((gapIdx+1)%GAP_SETS.length));
+
+    /* =====================================================================
+       12. SECTION 5: 60-MINUTE TIMED TEST (50 QUESTIONS)
+       ===================================================================== */
+    function buildExam50() {
+      const p1 = shuffle(MCQ_BANK).slice(0, 20).map((m, i) => ({
+        num:i+1, part:'Part 1: Vocabulary & Expression MCQs', key:'MCQ', type:'mcq',
+        prompt:m.q, opts:shuffle([...m.opts]), ans:m.opts[m.ans], exp:m.exp
+      }));
+      const gapIds = [1,2,3,4,5,6,14,15,29,33,49,50];
+      const p2 = shuffle(gapIds).map((id, i) => {
+        const item = LEXICON.find(x => x.id===id);
+        const distract = shuffle(LEXICON.filter(x => x.id!==id && x.category===item.category)).slice(0,3).map(x=>x.term);
+        return {
+          num:21+i, part:'Part 2: Context Gap-Fill Dropdowns', key:'Gap-Fill', type:'select',
+          prompt:GAP_SETS.find(s=>s.sentences[id]).sentences[id],
+          opts:shuffle([item.term, ...distract]), ans:item.term, exp:item.explanation
+        };
+      });
+      const p3 = MIRROR_CHECK_QS.map((m, i) => ({
+        num:33+i, part:'Part 3: Antonym & Grammatical Mirror', key:'Mirror', type:'mcq',
+        prompt:m.s.replace('___','______'), opts:shuffle([...m.opts]), ans:m.ans, exp:m.why
+      }));
+      const colIds = [74,75,76,77,81,82,84,85];
+      const p4 = shuffle(colIds).map((id, i) => {
+        const item = LEXICON.find(x => x.id===id);
+        const distract = shuffle(LEXICON.filter(x => x.category==='Collocations' && x.id!==id)).slice(0,3).map(x=>x.term);
+        return {
+          num:43+i, part:'Part 4: Speaking & Writing Collocations', key:'Collocations', type:'mcq',
+          prompt:`Choose the collocation matching: "${item.explanation}"`,
+          opts:shuffle([item.term, ...distract]), ans:item.term, exp:item.examples[0].replace(/\*\*/g,'')
+        };
+      });
+      return [...p1, ...p2, ...p3, ...p4];
+    }
+
+    function startTest() {
+      testQs = buildExam50(); testCur=0; testAns={}; testFlags=new Set();
+      testSecLeft=3600; testPaused=false; testDone=false;
+      document.getElementById('testLaunch').classList.add('hidden');
+      document.getElementById('testReport').classList.add('hidden');
+      document.getElementById('testActive').classList.remove('hidden');
+      document.getElementById('testPauseMask').classList.add('hidden');
+      document.getElementById('testExamBody').classList.remove('hidden');
+      renderTestQ(); renderTestNav();
+      clearInterval(testTimerId);
+      updateTestTimer();
+      testTimerId = setInterval(() => {
+        if (testPaused || testDone) return;
+        testSecLeft--; updateTestTimer();
+        if (testSecLeft <= 0) { clearInterval(testTimerId); submitTest(); }
+      }, 1000);
+    }
+
+    function updateTestTimer() {
+      const el = document.getElementById('testTimer');
+      el.textContent = mmss(testSecLeft);
+      el.classList.remove('text-indigo-700','dark:text-indigo-300','text-amber-600','text-rose-600','timer-urgent');
+      if (testSecLeft <= 300) el.classList.add('text-rose-600','timer-urgent');
+      else if (testSecLeft <= 600) el.classList.add('text-amber-600');
+      else el.classList.add('text-indigo-700','dark:text-indigo-300');
+    }
+
+    function renderTestQ() {
+      const q = testQs[testCur];
+      document.getElementById('testQPart').textContent = q.part;
+      document.getElementById('testQNumLabel').textContent = `Question ${q.num} of 50`;
+      const f = testFlags.has(q.num);
+      const fb = document.getElementById('btnTestFlag');
+      fb.textContent = f ? '⚑ Flagged' : '⚐ Flag';
+      fb.className = `min-h-[36px] px-3 rounded-xl border text-xs font-bold transition ${f?'bg-amber-100 border-amber-400 text-amber-800 dark:bg-amber-900/40 dark:text-amber-200':'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}`;
+
+      const curVal = testAns[q.num] || '';
+      const slot = document.getElementById('testQSlot');
+      if (q.type === 'select') {
+        const selHtml = `<select id="testSelInput" class="cloze-select mx-1 min-h-[40px] rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 text-indigo-700 dark:text-indigo-200 text-sm font-bold px-3"><option value="">— select —</option>${q.opts.map(o=>`<option value="${esc(o)}" ${o===curVal?'selected':''}>${esc(o)}</option>`).join('')}</select>`;
+        slot.innerHTML = `<p class="text-base sm:text-lg font-medium leading-relaxed">${esc(q.prompt).replace('___', selHtml)}</p>`;
+        document.getElementById('testSelInput').addEventListener('change', e => {
+          if (e.target.value) testAns[q.num]=e.target.value; else delete testAns[q.num];
+          renderTestNav();
+        });
+      } else {
+        slot.innerHTML = `<p class="text-base sm:text-lg font-bold leading-snug mb-4">${esc(q.prompt)}</p><div class="space-y-2.5">${q.opts.map(o=>`<label class="flex items-center gap-3 min-h-[44px] px-4 py-2 rounded-xl border cursor-pointer text-sm font-medium transition ${curVal===o?'border-indigo-600 bg-indigo-50 dark:bg-indigo-900/30':'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:border-indigo-400'}"><input type="radio" name="tq" value="${esc(o)}" ${curVal===o?'checked':''} class="w-4 h-4 accent-indigo-600"/><span>${esc(o)}</span></label>`).join('')}</div>`;
+        slot.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener('change', () => {
+          testAns[q.num] = r.value; renderTestQ(); renderTestNav();
+        }));
+      }
+      document.getElementById('btnTestPrev').disabled = testCur === 0;
+      document.getElementById('btnTestNext').textContent = testCur === testQs.length-1 ? 'Finish & Review' : 'Next →';
+    }
+
+    function renderTestNav() {
+      document.getElementById('testAnsCount').textContent = `${Object.keys(testAns).length}/50`;
+      document.getElementById('testFlagCount').textContent = testFlags.size;
+      document.getElementById('testNavGrid').innerHTML = testQs.map((q, i) => {
+        const isAns = !!testAns[q.num], isFlag = testFlags.has(q.num), isCur = i===testCur;
+        return `<button type="button" data-tj="${i}" class="relative min-h-[34px] rounded-lg text-xs font-bold transition ${
+          isAns ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
+        } ${isCur ? 'ring-2 ring-offset-1 ring-slate-900 dark:ring-white' : ''}">${q.num}${isFlag?'<span class="w-2 h-2 rounded-full bg-amber-400 absolute -top-0.5 -right-0.5"></span>':''}</button>`;
+      }).join('');
+      document.querySelectorAll('[data-tj]').forEach(b => b.addEventListener('click', () => { testCur=parseInt(b.dataset.tj,10); renderTestQ(); renderTestNav(); }));
+    }
+
+    function submitTest() {
+      testDone=true; clearInterval(testTimerId);
+      let raw=0;
+      const sec = { MCQ:{c:0,t:0}, 'Gap-Fill':{c:0,t:0}, Mirror:{c:0,t:0}, Collocations:{c:0,t:0} };
+      testQs.forEach(q => {
+        sec[q.key].t++;
+        if (testAns[q.num] === q.ans) { raw++; sec[q.key].c++; }
+      });
+      const pct = Math.round((raw/50)*100);
+      appState.quizScores.lastTest = pct; saveState();
+      const tier = pct>=85 ? 'Band 8.0+ Ready' : pct>=70 ? 'Band 7.0–7.5' : 'Building Toward Band 8';
+      document.getElementById('testActive').classList.add('hidden');
+      document.getElementById('testReport').classList.remove('hidden');
+      document.getElementById('repScore').textContent = `${raw}/50`;
+      document.getElementById('repPct').textContent = `${pct}%`;
+      document.getElementById('repTime').textContent = mmss(3600-Math.max(0,testSecLeft));
+      document.getElementById('repTier').textContent = tier;
+
+      document.getElementById('repBars').innerHTML = Object.keys(sec).map(k => {
+        const p = Math.round((sec[k].c/sec[k].t)*100);
+        return `<div><div class="flex justify-between text-xs font-bold mb-1"><span>${k}</span><span>${sec[k].c}/${sec[k].t} (${p}%)</span></div><div class="h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-indigo-600 rounded-full" style="width:${p}%"></div></div></div>`;
+      }).join('');
+      renderReportList('all');
+    }
+
+    function renderReportList(filter) {
+      document.querySelectorAll('.rep-filter-btn').forEach(b => {
+        const act = b.dataset.repfilter===filter;
+        b.className = `rep-filter-btn px-3 py-1 rounded-lg text-xs font-bold ${act?'bg-white dark:bg-slate-900 shadow-sm text-indigo-600':'text-slate-500'}`;
+      });
+      const list = testQs.filter(q => {
+        const ok = testAns[q.num]===q.ans;
+        if (filter==='incorrect') return !ok;
+        if (filter==='flagged') return testFlags.has(q.num);
+        return true;
+      });
+      document.getElementById('repReviewList').innerHTML = list.map(q => {
+        const u = testAns[q.num] || '(Unanswered)';
+        const ok = u===q.ans;
+        return `<div class="p-3.5 rounded-xl border ${ok?'border-emerald-200 dark:border-emerald-800 bg-emerald-50/40 dark:bg-emerald-900/10':'border-rose-200 dark:border-rose-800 bg-rose-50/40 dark:bg-rose-900/10'} text-xs sm:text-sm"><div class="flex justify-between font-bold mb-1"><span>Q${q.num} · ${esc(q.key)}</span><span class="${ok?'text-emerald-600':'text-rose-600'}">${ok?'Correct ✓':'Incorrect ✕'}</span></div><div>Your answer: <strong>${esc(u)}</strong> · Correct: <strong class="text-emerald-700 dark:text-emerald-400">${esc(q.ans)}</strong></div><div class="text-xs text-slate-500 mt-1">${esc(q.exp)}</div></div>`;
+      }).join('') || '<p class="text-center text-sm text-slate-400 py-6">No items match this filter.</p>';
+    }
+
+    document.getElementById('btnStartTest').addEventListener('click', startTest);
+    document.getElementById('btnTestPrev').addEventListener('click', () => { if(testCur>0){testCur--; renderTestQ(); renderTestNav();} });
+    document.getElementById('btnTestNext').addEventListener('click', () => { if(testCur<testQs.length-1){testCur++; renderTestQ(); renderTestNav();} else document.getElementById('btnTestSubmitOpen').click(); });
+    document.getElementById('btnTestFlag').addEventListener('click', () => { const qn=testQs[testCur].num; if(testFlags.has(qn)) testFlags.delete(qn); else testFlags.add(qn); renderTestQ(); renderTestNav(); });
+    document.getElementById('btnTestPause').addEventListener('click', () => { testPaused=true; document.getElementById('testPauseMask').classList.remove('hidden'); document.getElementById('testExamBody').classList.add('hidden'); });
+    document.getElementById('btnTestResume').addEventListener('click', () => { testPaused=false; document.getElementById('testPauseMask').classList.add('hidden'); document.getElementById('testExamBody').classList.remove('hidden'); });
+    document.getElementById('btnTestSubmitOpen').addEventListener('click', () => {
+      const rem = 50 - Object.keys(testAns).length;
+      document.getElementById('submitModalText').textContent = rem>0 ? `You have ${rem} unanswered question${rem===1?'':'s'}. Submit and grade anyway?` : 'All 50 questions answered. Ready to view your diagnostic report?';
+      document.getElementById('submitModal').classList.remove('hidden');
+    });
+    document.getElementById('btnModalCancel').addEventListener('click', () => document.getElementById('submitModal').classList.add('hidden'));
+    document.getElementById('btnModalConfirm').addEventListener('click', () => { document.getElementById('submitModal').classList.add('hidden'); submitTest(); });
+    document.getElementById('btnRetakeExam').addEventListener('click', startTest);
+    document.querySelectorAll('.rep-filter-btn').forEach(b => b.addEventListener('click', () => renderReportList(b.dataset.repfilter)));
+
+    /* =====================================================================
+       13. INITIALIZATION
+       ===================================================================== */
+    applyTheme();
+    updateHeaderStats();
+    renderCategoryChips();
+    applyFcFilters();
+    loadAntRound(0);
+    switchAntSubMode('match');
+    renderMcqFilters();
+    startMcqSet(true);
+    loadGapSet(0);
+    switchTab('flashcards');
+  </script>
+</body>
+</html>
